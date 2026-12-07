@@ -19,49 +19,160 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RAW_DIR = os.path.join(BASE_DIR, "data", "raw")
 PROCESSED_DIR = os.path.join(BASE_DIR, "data", "processed")
 
+
 # ---------------------- THEME ----------------------------
 
 st.markdown("""
 <style>
+    /* Main application */
     .stApp {
-        background-color: #F6F8FC;
+        background: #F4F7FC;
         color: #172B4D;
     }
 
+    .block-container {
+        max-width: 1500px;
+        padding-top: 2rem;
+        padding-bottom: 3rem;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+        color: #142B4D !important;
+        font-weight: 700 !important;
+        letter-spacing: -0.4px;
+    }
+
+    p, label, .stMarkdown, .stCaption {
+        color: #475569;
+    }
+
+    /* Sidebar */
     [data-testid="stSidebar"] {
-        background-color: #FFFFFF;
+        background: #FFFFFF;
         border-right: 1px solid #E5EAF2;
     }
 
-    .block-container {
-        padding-top: 2rem;
-        padding-bottom: 2rem;
+    [data-testid="stSidebar"] > div:first-child {
+        padding: 1.5rem 1rem;
     }
 
-    h1, h2, h3 {
-        color: #142B4D;
+    [data-testid="stSidebar"] * {
+        color: #263B59;
     }
 
+    [data-testid="stSidebar"] h1 {
+        color: #173B70 !important;
+        font-size: 30px !important;
+        font-weight: 800 !important;
+        letter-spacing: 1px;
+    }
+
+    [data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+        color: #64748B !important;
+    }
+
+    /* Sidebar navigation */
+    [data-testid="stSidebar"] div[role="radiogroup"] {
+        gap: 7px;
+    }
+
+    [data-testid="stSidebar"] div[role="radiogroup"] label {
+        background: #F7F9FD;
+        border: 1px solid transparent;
+        border-radius: 9px;
+        padding: 9px 12px;
+        transition: all 0.2s ease;
+    }
+
+    [data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+        background: #EAF2FF;
+        border-color: #D7E6FF;
+    }
+
+    /* KPI metric cards */
     [data-testid="stMetric"] {
         background: #FFFFFF;
         border: 1px solid #E5EAF2;
-        padding: 18px;
-        border-radius: 12px;
-        box-shadow: 0 2px 8px rgba(20,43,77,0.04);
+        border-top: 3px solid #3B82F6;
+        border-radius: 13px;
+        padding: 18px 20px;
+        box-shadow: 0 4px 14px rgba(20, 43, 77, 0.055);
+        min-height: 112px;
+        transition: all 0.2s ease;
+    }
+
+    [data-testid="stMetric"]:hover {
+        border-color: #BFDBFE;
+        border-top-color: #2563EB;
+        box-shadow: 0 7px 20px rgba(37, 99, 235, 0.09);
+        transform: translateY(-2px);
+    }
+
+    [data-testid="stMetricLabel"] p {
+        color: #64748B !important;
+        font-weight: 600 !important;
     }
 
     [data-testid="stMetricLabel"] {
-        color: #64748B;
+        color: #64748B !important;
+        font-size: 13px !important;
+        font-weight: 600 !important;
     }
 
     [data-testid="stMetricValue"] {
-        color: #173B70;
+        color: #173B70 !important;
+        font-size: 28px !important;
+        font-weight: 750 !important;
+    }
+
+    [data-testid="stMetricDelta"] {
+        font-size: 12px !important;
+    }
+
+    /* Inputs and filters */
+    .stSelectbox > div > div,
+    .stMultiSelect > div > div,
+    .stTextInput > div > div {
+        border-radius: 9px;
+        border-color: #DCE4F0;
+        background: #FFFFFF;
+    }
+
+    /* Buttons */
+    .stButton > button,
+    .stDownloadButton > button {
+        border-radius: 9px;
+        border: 1px solid #D7E3F5;
+        font-weight: 600;
+        transition: all 0.2s ease;
+    }
+
+    .stButton > button:hover,
+    .stDownloadButton > button:hover {
+        border-color: #2563EB;
+        color: #2563EB;
+    }
+
+    /* Tables */
+    [data-testid="stDataFrame"] {
+        border: 1px solid #E5EAF2;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #FFFFFF;
+    }
+
+    /* Dividers and captions */
+    hr {
+        border-color: #E5EAF2;
+        margin-top: 1.5rem;
+        margin-bottom: 1.5rem;
     }
 
     .brand-tagline {
         color: #64748B;
-        font-size: 13px;
-        margin-top: -12px;
+        font-size: 14px;
+        margin-top: -10px;
         margin-bottom: 25px;
     }
 
@@ -69,9 +180,28 @@ st.markdown("""
         color: #64748B;
         font-size: 13px;
     }
+
+    /* Alerts and information panels */
+    [data-testid="stAlert"] {
+        border-radius: 10px;
+    }
+
+    /* Responsive spacing */
+    @media (max-width: 768px) {
+        .block-container {
+            padding: 1rem 1rem 2rem;
+        }
+
+        [data-testid="stMetric"] {
+            padding: 14px;
+        }
+
+        [data-testid="stMetricValue"] {
+            font-size: 23px !important;
+        }
+    }
 </style>
 """, unsafe_allow_html=True)
-
 
 # ---------------------- DATA LOADING ---------------------
 
@@ -217,7 +347,64 @@ def section_title(title, description=None):
 
 
 def show_metric(label, value, delta=None):
-    st.metric(label=label, value=value, delta=delta)
+    """Render a clean NEXORA KPI card."""
+    with st.container(border=True):
+        st.metric(
+            label=label,
+            value=value,
+            delta=delta,
+            border=False
+        )
+
+
+def style_chart(fig, height=None):
+    """Apply consistent NEXORA light-theme styling."""
+
+    fig.update_layout(
+        template="plotly_white",
+        paper_bgcolor="#FFFFFF",
+        plot_bgcolor="#FFFFFF",
+        font=dict(
+            family="Arial, sans-serif",
+            size=12,
+            color="#334155"
+        ),
+        title=dict(
+            font=dict(size=17, color="#173B70"),
+            x=0.02,
+            xanchor="left"
+        ),
+        margin=dict(l=25, r=25, t=60, b=35),
+        legend=dict(
+            bgcolor="rgba(255,255,255,0)",
+            font=dict(color="#475569")
+        ),
+        hoverlabel=dict(
+            bgcolor="#FFFFFF",
+            bordercolor="#DCE4F0",
+            font=dict(color="#172B4D", size=12)
+        )
+    )
+
+    if height is not None:
+        fig.update_layout(height=height)
+
+    fig.update_xaxes(
+        showgrid=False,
+        zeroline=False,
+        linecolor="#E5EAF2",
+        tickfont=dict(color="#64748B")
+    )
+
+    fig.update_yaxes(
+        showgrid=True,
+        gridcolor="#EDF1F7",
+        zeroline=False,
+        linecolor="#E5EAF2",
+        tickfont=dict(color="#64748B")
+    )
+
+    return fig
 
 
 def make_bar(df, x, y, title, color=None, horizontal=False):
@@ -244,7 +431,7 @@ def make_bar(df, x, y, title, color=None, horizontal=False):
         title_font_size=17
     )
 
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(style_chart(fig), use_container_width=True)
 
 
 def show_table(df, height=350):
@@ -346,7 +533,7 @@ if selected_page == "Executive Overview":
             template="plotly_white"
         )
         fig.update_layout(height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(style_chart(fig), use_container_width=True)
 
     with right:
         section_title("Task Status Distribution")
@@ -366,7 +553,7 @@ if selected_page == "Executive Overview":
             template="plotly_white"
         )
         fig.update_layout(height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(style_chart(fig), use_container_width=True)
 
     st.markdown("---")
 
@@ -398,7 +585,7 @@ if selected_page == "Executive Overview":
             yaxis_title="Average Performance",
             xaxis_tickangle=-40
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(style_chart(fig), use_container_width=True)
 
     section_title("Performance Segmentation")
 
@@ -417,7 +604,7 @@ if selected_page == "Executive Overview":
         template="plotly_white"
     )
     fig.update_layout(height=320)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(style_chart(fig), use_container_width=True)
 
 
 # =========================================================
@@ -503,22 +690,22 @@ elif selected_page == "Intern Explorer":
 
         c1, c2, c3, c4 = st.columns(4)
 
-        c1.metric(
+        show_metric(
             "Performance",
             f'{intern["performance_score"]:.1f}/100'
         )
 
-        c2.metric(
+        show_metric(
             "Progress",
             f'{intern["progress_percentage"]:.1f}%'
         )
 
-        c3.metric(
+        show_metric(
             "Completed Tasks",
             f'{intern["completed_tasks"]}/{intern["assigned_tasks"]}'
         )
 
-        c4.metric(
+        show_metric(
             "On-time Rate",
             f'{intern["on_time_rate"]:.1f}%'
         )
@@ -585,18 +772,18 @@ elif selected_page == "Task Intelligence":
 
     c1, c2, c3 = st.columns(3)
 
-    c1.metric("Total Tasks", f"{total:,}")
-    c2.metric("Completed", f"{completed:,}")
-    c3.metric(
+    show_metric("Total Tasks", f"{total:,}")
+    show_metric("Completed", f"{completed:,}")
+    show_metric(
         "Completion Rate",
         f"{completed / total * 100:.1f}%" if total else "0%"
     )
 
     c4, c5, c6 = st.columns(3)
 
-    c4.metric("On Time", f"{on_time:,}")
-    c5.metric("Late", f"{late:,}")
-    c6.metric("Pending Submissions", f"{pending:,}")
+    show_metric("On Time", f"{on_time:,}")
+    show_metric("Late", f"{late:,}")
+    show_metric("Pending Submissions", f"{pending:,}")
 
     st.markdown("---")
 
@@ -619,7 +806,7 @@ elif selected_page == "Task Intelligence":
             hole=0.5,
             template="plotly_white"
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(style_chart(fig), use_container_width=True)
 
     with right:
         section_title("Submission Status")
@@ -638,7 +825,7 @@ elif selected_page == "Task Intelligence":
             color="Status",
             template="plotly_white"
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(style_chart(fig), use_container_width=True)
 
     st.markdown("---")
 
@@ -660,7 +847,7 @@ elif selected_page == "Task Intelligence":
             }
         )
         fig.update_layout(height=400)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(style_chart(fig), use_container_width=True)
 
         show_table(weekly)
 
@@ -724,9 +911,9 @@ elif selected_page == "Risk & Interventions":
 
         c1, c2, c3 = st.columns(3)
 
-        c1.metric("High Risk", int(risk_counts["High"]))
-        c2.metric("Medium Risk", int(risk_counts["Medium"]))
-        c3.metric("Low Risk", int(risk_counts["Low"]))
+        show_metric("High Risk", int(risk_counts["High"]))
+        show_metric("Medium Risk", int(risk_counts["Medium"]))
+        show_metric("Low Risk", int(risk_counts["Low"]))
 
         st.markdown("---")
 
@@ -746,7 +933,7 @@ elif selected_page == "Risk & Interventions":
                 hole=0.5,
                 template="plotly_white"
             )
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(style_chart(fig), use_container_width=True)
 
         with right:
             section_title("Risk Drivers")
@@ -762,7 +949,7 @@ elif selected_page == "Risk & Interventions":
                     template="plotly_white"
                 )
                 fig.update_layout(height=380)
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(style_chart(fig), use_container_width=True)
 
         st.markdown("---")
 
@@ -808,7 +995,7 @@ elif selected_page == "Risk & Interventions":
                 height=420,
                 xaxis_tickangle=-40
             )
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(style_chart(fig), use_container_width=True)
 
     else:
         st.warning("Risk analysis report is unavailable.")
@@ -839,7 +1026,8 @@ elif selected_page == "Management Insights":
     if not insights.empty:
         for _, row in insights.iterrows():
             with st.container(border=True):
-                st.markdown(f"**{row['Area']}**")
+                st.markdown(f"### {row['Area']}")
+                st.markdown("**Key Finding**")
                 st.write(row["Key Finding"])
                 st.caption(
                     f"Recommended Action: {row['Recommended Action']}"
@@ -876,10 +1064,13 @@ elif selected_page == "Management Insights":
             template="plotly_white"
         )
         fig.update_layout(
-            height=380,
-            xaxis_tickangle=-25
+            height=420,
+            xaxis_tickangle=-25,
+            xaxis_title="Recommended Management Action",
+            yaxis_title="Number of Interns",
+            showlegend=False
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(style_chart(fig), use_container_width=True)
 
 
 # ---------------------- FOOTER ---------------------------
