@@ -1,0 +1,45 @@
+priority_rank,intern_id,track,internship_duration,performance_score,progress_percentage,total_overdue_tasks,internship_status,risk_reason
+1,INT-2026-000025,Data Analytics & Visualization,3 Weeks,0.0,0.0,6,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+2,INT-2026-000056,Cloud & DevOps Engineering,6 Weeks,5.83,8.33,4,In Progress,Low Performance
+3,INT-2026-000131,Cloud & DevOps Engineering,4 Weeks,8.75,12.5,3,In Progress,Low Performance
+4,INT-2026-000072,Software Testing & QA Automation,3 Weeks,23.33,33.33,4,Ended - Incomplete,Low Performance
+5,INT-2026-000013,AI Chatbot & RAG Development,4 Weeks,32.5,25.0,3,In Progress,Low Performance
+6,INT-2026-000067,Python & Automation,4 Weeks,36.25,37.5,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+7,INT-2026-000220,Data Analytics & Visualization,4 Weeks,36.25,37.5,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+8,INT-2026-000271,UI/UX Design,6 Weeks,37.5,25.0,9,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+9,INT-2026-000211,UI/UX Design,6 Weeks,37.5,25.0,4,In Progress,Low Performance
+10,INT-2026-000264,AI Workflow Automation,6 Weeks,37.5,25.0,4,In Progress,Low Performance
+11,INT-2026-000079,Web Development,3 Weeks,38.33,33.33,4,Ended - Incomplete,Low Performance
+12,INT-2026-000108,Front End Development,3 Weeks,38.33,33.33,4,Ended - Incomplete,Low Performance
+13,INT-2026-000289,Web Development,3 Weeks,38.33,33.33,4,Ended - Incomplete,Low Performance
+14,INT-2026-000011,Cloud & DevOps Engineering,3 Weeks,41.67,16.67,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+15,INT-2026-000041,Cloud & DevOps Engineering,3 Weeks,41.67,16.67,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+16,INT-2026-000136,UI/UX Design,3 Weeks,41.67,16.67,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+17,INT-2026-000168,Front End Development,3 Weeks,41.67,16.67,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+18,INT-2026-000265,Data Analytics & Visualization,3 Weeks,41.67,16.67,3,In Progress,Low Performance
+19,INT-2026-000068,GitHub & Open Source Development,4 Weeks,42.5,50.0,4,Ended - Incomplete,Low Performance
+20,INT-2026-000050,Artificial Intelligence & Machine Learning,3 Weeks,45.0,50.0,3,Ended - Incomplete,Low Performance
+21,INT-2026-000026,Cloud & DevOps Engineering,6 Weeks,45.83,33.33,5,In Progress,Low Performance + Multiple Overdue Tasks
+22,INT-2026-000102,Software Testing & QA Automation,6 Weeks,45.83,33.33,2,In Progress,Low Performance
+23,INT-2026-000001,UI/UX Design,4 Weeks,46.25,37.5,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+24,INT-2026-000226,UI/UX Design,4 Weeks,46.25,37.5,5,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+25,INT-2026-000230,Artificial Intelligence & Machine Learning,4 Weeks,46.25,37.5,2,In Progress,Low Performance
+26,INT-2026-000270,Flutter Development,6 Weeks,47.17,41.67,1,In Progress,Low Performance
+27,INT-2026-000182,Prompt Engineering,4 Weeks,47.5,25.0,6,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+28,INT-2026-000193,AI Chatbot & RAG Development,4 Weeks,47.5,25.0,6,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+29,INT-2026-000228,Front End Development,4 Weeks,47.5,25.0,6,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+30,INT-2026-000262,Python & Automation,4 Weeks,47.5,25.0,6,Ended - Incomplete,Low Performance + Multiple Overdue Tasks
+31,INT-2026-000046,UI/UX Design,6 Weeks,47.5,25.0,1,In Progress,Low Performance
+32,INT-2026-000119,Cyber Security,6 Weeks,53.17,41.67,5,In Progress,Multiple Overdue Tasks
+33,INT-2026-000003,Front End Development,6 Weeks,55.0,50.0,6,Ended - Incomplete,Multiple Overdue Tasks
+34,INT-2026-000012,Software Testing & QA Automation,4 Weeks,56.25,37.5,5,Ended - Incomplete,Multiple Overdue Tasks
+35,INT-2026-000020,Artificial Intelligence & Machine Learning,4 Weeks,56.25,37.5,5,Ended - Incomplete,Multiple Overdue Tasks
+36,INT-2026-000084,AI Workflow Automation,4 Weeks,56.25,37.5,5,Ended - Incomplete,Multiple Overdue Tasks
+37,INT-2026-000239,Cyber Security,4 Weeks,56.25,37.5,5,Ended - Incomplete,Multiple Overdue Tasks
+38,INT-2026-000253,AI Chatbot & RAG Development,4 Weeks,56.25,37.5,5,Ended - Incomplete,Multiple Overdue Tasks
+39,INT-2026-000278,GitHub & Open Source Development,4 Weeks,56.25,37.5,5,Ended - Incomplete,Multiple Overdue Tasks
+40,INT-2026-000148,AI Chatbot & RAG Development,6 Weeks,59.17,41.67,7,Ended - Incomplete,Multiple Overdue Tasks
+41,INT-2026-000192,Software Testing & QA Automation,6 Weeks,62.26,58.33,5,Ended - Incomplete,Multiple Overdue Tasks
+42,INT-2026-000287,Prompt Engineering,6 Weeks,62.26,58.33,5,Ended - Incomplete,Multiple Overdue Tasks
+43,INT-2026-000163,AI Chatbot & RAG Development,6 Weeks,66.54,58.33,5,Ended - Incomplete,Multiple Overdue Tasks
+44,INT-2026-000277,Python & Automation,6 Weeks,70.83,58.33,5,In Progress,Multiple Overdue Tasks

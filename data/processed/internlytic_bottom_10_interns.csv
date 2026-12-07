@@ -1,0 +1,11 @@
+intern_id,intern_name,track,joining_date,internship_duration,duration_weeks,internship_end_date,internship_mode,assigned_tasks,completed_tasks,progress_percentage,on_time_rate,performance_score,internship_status
+INT-2026-000025,Intern_025,Data Analytics & Visualization,2026-10-31,3 Weeks,3,2026-11-21,Online-Remote,6,0,0.0,0.0,0.0,Ended - Incomplete
+INT-2026-000056,Intern_056,Cloud & DevOps Engineering,2026-11-18,6 Weeks,6,2026-12-30,Online-Remote,12,1,8.33,0.0,5.83,In Progress
+INT-2026-000131,Intern_131,Cloud & DevOps Engineering,2026-11-20,4 Weeks,4,2026-12-18,Online-Remote,8,1,12.5,0.0,8.75,In Progress
+INT-2026-000072,Intern_072,Software Testing & QA Automation,2026-11-13,3 Weeks,3,2026-12-04,Online-Remote,6,2,33.33,0.0,23.33,Ended - Incomplete
+INT-2026-000013,Intern_013,AI Chatbot & RAG Development,2026-11-17,4 Weeks,4,2026-12-15,Online-Remote,8,2,25.0,50.0,32.5,In Progress
+INT-2026-000220,Intern_220,Data Analytics & Visualization,2026-11-07,4 Weeks,4,2026-12-05,Online-Remote,8,3,37.5,33.33,36.25,Ended - Incomplete
+INT-2026-000067,Intern_067,Python & Automation,2026-10-01,4 Weeks,4,2026-10-29,Online-Remote,8,3,37.5,33.33,36.25,Ended - Incomplete
+INT-2026-000264,Intern_264,AI Workflow Automation,2026-11-13,6 Weeks,6,2026-12-25,Online-Remote,12,3,25.0,66.67,37.5,In Progress
+INT-2026-000211,Intern_211,UI/UX Design,2026-11-12,6 Weeks,6,2026-12-24,Online-Remote,12,3,25.0,66.67,37.5,In Progress
+INT-2026-000271,Intern_271,UI/UX Design,2026-10-10,6 Weeks,6,2026-11-21,Online-Remote,12,3,25.0,66.67,37.5,Ended - Incomplete

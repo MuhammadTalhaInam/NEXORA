@@ -1,0 +1,11 @@
+intern_id,intern_name,track,joining_date,internship_duration,duration_weeks,internship_end_date,internship_mode,assigned_tasks,completed_tasks,progress_percentage,on_time_rate,performance_score,internship_status
+INT-2026-000040,Intern_040,Data Analytics & Visualization,2026-10-11,4 Weeks,4,2026-11-08,Online-Remote,8,8,100.0,100.0,100.0,Completed
+INT-2026-000053,Intern_053,GitHub & Open Source Development,2026-10-31,3 Weeks,3,2026-11-21,Online-Remote,6,6,100.0,100.0,100.0,Completed
+INT-2026-000258,Intern_258,Front End Development,2026-11-05,4 Weeks,4,2026-12-03,Online-Remote,8,8,100.0,100.0,100.0,Completed
+INT-2026-000113,Intern_113,GitHub & Open Source Development,2026-10-04,3 Weeks,3,2026-10-25,Online-Remote,6,6,100.0,100.0,100.0,Completed
+INT-2026-000161,Intern_161,Cloud & DevOps Engineering,2026-10-29,3 Weeks,3,2026-11-19,Online-Remote,6,6,100.0,100.0,100.0,Completed
+INT-2026-000169,Intern_169,Web Development,2026-10-22,4 Weeks,4,2026-11-19,Online-Remote,8,8,100.0,100.0,100.0,Completed
+INT-2026-000245,Intern_245,Artificial Intelligence & Machine Learning,2026-11-03,3 Weeks,3,2026-11-24,Online-Remote,6,6,100.0,100.0,100.0,Completed
+INT-2026-000199,Intern_199,Web Development,2026-10-09,3 Weeks,3,2026-10-30,Online-Remote,6,6,100.0,100.0,100.0,Completed
+INT-2026-000091,Intern_091,UI/UX Design,2026-11-05,4 Weeks,4,2026-12-03,Online-Remote,8,8,100.0,87.5,96.25,Completed
+INT-2026-000176,Intern_176,Cloud & DevOps Engineering,2026-10-22,4 Weeks,4,2026-11-19,Online-Remote,8,8,100.0,87.5,96.25,Completed

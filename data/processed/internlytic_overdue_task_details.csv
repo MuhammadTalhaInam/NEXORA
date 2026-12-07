@@ -1,0 +1,636 @@
+task_id,intern_id,track,task_name,week_number,assigned_date,due_date,completion_date,task_status,submission_status
+INT-2026-000001-T01,INT-2026-000001,UI/UX Design,Project Planning,1,2026-10-29,2026-10-31,,Not Started,Pending
+INT-2026-000001-T02,INT-2026-000001,UI/UX Design,Research and Analysis,1,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000001-T04,INT-2026-000001,UI/UX Design,Progress Evaluation,2,2026-11-08,2026-11-10,,Not Started,Pending
+INT-2026-000001-T05,INT-2026-000001,UI/UX Design,Final Project Development,3,2026-11-12,2026-11-14,,In Progress,Pending
+INT-2026-000001-T06,INT-2026-000001,UI/UX Design,Final Submission,3,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000002-T03,INT-2026-000002,Prompt Engineering,Task Implementation,2,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000002-T04,INT-2026-000002,Prompt Engineering,Progress Evaluation,2,2026-11-01,2026-11-03,,Not Started,Pending
+INT-2026-000002-T08,INT-2026-000002,Prompt Engineering,Research and Analysis,4,2026-11-15,2026-11-17,,Not Started,Pending
+INT-2026-000003-T02,INT-2026-000003,Front End Development,Research and Analysis,1,2026-10-12,2026-10-14,,In Progress,Pending
+INT-2026-000003-T03,INT-2026-000003,Front End Development,Task Implementation,2,2026-10-16,2026-10-18,,Not Started,Pending
+INT-2026-000003-T05,INT-2026-000003,Front End Development,Final Project Development,3,2026-10-23,2026-10-25,,Not Started,Pending
+INT-2026-000003-T07,INT-2026-000003,Front End Development,Project Planning,4,2026-10-30,2026-11-01,,In Progress,Pending
+INT-2026-000003-T10,INT-2026-000003,Front End Development,Progress Evaluation,5,2026-11-09,2026-11-11,,Not Started,Pending
+INT-2026-000003-T12,INT-2026-000003,Front End Development,Final Submission,6,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000004-T01,INT-2026-000004,Web Development,Project Planning,1,2026-11-14,2026-11-16,,Not Started,Pending
+INT-2026-000005-T01,INT-2026-000005,Artificial Intelligence & Machine Learning,Project Planning,1,2026-11-08,2026-11-10,,In Progress,Pending
+INT-2026-000005-T02,INT-2026-000005,Artificial Intelligence & Machine Learning,Research and Analysis,1,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000006-T01,INT-2026-000006,Backend Development with Supabase,Project Planning,1,2026-10-05,2026-10-07,,In Progress,Pending
+INT-2026-000006-T09,INT-2026-000006,Backend Development with Supabase,Task Implementation,5,2026-11-02,2026-11-04,,In Progress,Pending
+INT-2026-000006-T11,INT-2026-000006,Backend Development with Supabase,Final Project Development,6,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000007-T01,INT-2026-000007,Python & Automation,Project Planning,1,2026-11-02,2026-11-04,,In Progress,Pending
+INT-2026-000007-T08,INT-2026-000007,Python & Automation,Research and Analysis,4,2026-11-26,2026-11-28,,In Progress,Pending
+INT-2026-000008-T03,INT-2026-000008,GitHub & Open Source Development,Task Implementation,2,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000008-T04,INT-2026-000008,GitHub & Open Source Development,Progress Evaluation,2,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000009-T02,INT-2026-000009,AI Workflow Automation,Research and Analysis,1,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000010-T03,INT-2026-000010,Data Analytics & Visualization,Task Implementation,2,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000010-T06,INT-2026-000010,Data Analytics & Visualization,Final Submission,3,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000011-T01,INT-2026-000011,Cloud & DevOps Engineering,Project Planning,1,2026-11-10,2026-11-12,,In Progress,Pending
+INT-2026-000011-T02,INT-2026-000011,Cloud & DevOps Engineering,Research and Analysis,1,2026-11-13,2026-11-15,,Not Started,Pending
+INT-2026-000011-T03,INT-2026-000011,Cloud & DevOps Engineering,Task Implementation,2,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000011-T04,INT-2026-000011,Cloud & DevOps Engineering,Progress Evaluation,2,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000011-T05,INT-2026-000011,Cloud & DevOps Engineering,Final Project Development,3,2026-11-24,2026-11-26,,In Progress,Pending
+INT-2026-000012-T01,INT-2026-000012,Software Testing & QA Automation,Project Planning,1,2026-11-04,2026-11-06,,Not Started,Pending
+INT-2026-000012-T02,INT-2026-000012,Software Testing & QA Automation,Research and Analysis,1,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000012-T04,INT-2026-000012,Software Testing & QA Automation,Progress Evaluation,2,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000012-T05,INT-2026-000012,Software Testing & QA Automation,Final Project Development,3,2026-11-18,2026-11-20,,In Progress,Pending
+INT-2026-000012-T08,INT-2026-000012,Software Testing & QA Automation,Research and Analysis,4,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000013-T02,INT-2026-000013,AI Chatbot & RAG Development,Research and Analysis,1,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000013-T03,INT-2026-000013,AI Chatbot & RAG Development,Task Implementation,2,2026-11-24,2026-11-26,,Not Started,Pending
+INT-2026-000013-T05,INT-2026-000013,AI Chatbot & RAG Development,Final Project Development,3,2026-12-01,2026-12-03,,Not Started,Pending
+INT-2026-000014-T01,INT-2026-000014,Cyber Security,Project Planning,1,2026-11-02,2026-11-04,,In Progress,Pending
+INT-2026-000014-T04,INT-2026-000014,Cyber Security,Progress Evaluation,2,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000014-T05,INT-2026-000014,Cyber Security,Final Project Development,3,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000014-T08,INT-2026-000014,Cyber Security,Research and Analysis,4,2026-11-26,2026-11-28,,Not Started,Pending
+INT-2026-000015-T02,INT-2026-000015,Flutter Development,Research and Analysis,1,2026-10-24,2026-10-26,,In Progress,Pending
+INT-2026-000015-T03,INT-2026-000015,Flutter Development,Task Implementation,2,2026-10-28,2026-10-30,,Not Started,Pending
+INT-2026-000015-T04,INT-2026-000015,Flutter Development,Progress Evaluation,2,2026-10-31,2026-11-02,,In Progress,Pending
+INT-2026-000015-T05,INT-2026-000015,Flutter Development,Final Project Development,3,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000016-T02,INT-2026-000016,UI/UX Design,Research and Analysis,1,2026-10-30,2026-11-01,,In Progress,Pending
+INT-2026-000016-T07,INT-2026-000016,UI/UX Design,Project Planning,4,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000016-T08,INT-2026-000016,UI/UX Design,Research and Analysis,4,2026-11-20,2026-11-22,,Not Started,Pending
+INT-2026-000017-T03,INT-2026-000017,Prompt Engineering,Task Implementation,2,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000017-T04,INT-2026-000017,Prompt Engineering,Progress Evaluation,2,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000017-T07,INT-2026-000017,Prompt Engineering,Project Planning,4,2026-11-18,2026-11-20,,In Progress,Pending
+INT-2026-000018-T02,INT-2026-000018,Front End Development,Research and Analysis,1,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000018-T03,INT-2026-000018,Front End Development,Task Implementation,2,2026-11-21,2026-11-23,,In Progress,Pending
+INT-2026-000019-T04,INT-2026-000019,Web Development,Progress Evaluation,2,2026-10-11,2026-10-13,,In Progress,Pending
+INT-2026-000020-T01,INT-2026-000020,Artificial Intelligence & Machine Learning,Project Planning,1,2026-10-12,2026-10-14,,Not Started,Pending
+INT-2026-000020-T02,INT-2026-000020,Artificial Intelligence & Machine Learning,Research and Analysis,1,2026-10-15,2026-10-17,,Not Started,Pending
+INT-2026-000020-T05,INT-2026-000020,Artificial Intelligence & Machine Learning,Final Project Development,3,2026-10-26,2026-10-28,,Not Started,Pending
+INT-2026-000020-T07,INT-2026-000020,Artificial Intelligence & Machine Learning,Project Planning,4,2026-11-02,2026-11-04,,In Progress,Pending
+INT-2026-000020-T08,INT-2026-000020,Artificial Intelligence & Machine Learning,Research and Analysis,4,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000021-T01,INT-2026-000021,Backend Development with Supabase,Project Planning,1,2026-10-04,2026-10-06,,Not Started,Pending
+INT-2026-000021-T02,INT-2026-000021,Backend Development with Supabase,Research and Analysis,1,2026-10-07,2026-10-09,,Not Started,Pending
+INT-2026-000021-T03,INT-2026-000021,Backend Development with Supabase,Task Implementation,2,2026-10-11,2026-10-13,,In Progress,Pending
+INT-2026-000021-T07,INT-2026-000021,Backend Development with Supabase,Project Planning,4,2026-10-25,2026-10-27,,In Progress,Pending
+INT-2026-000022-T03,INT-2026-000022,Python & Automation,Task Implementation,2,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000022-T06,INT-2026-000022,Python & Automation,Final Submission,3,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000025-T01,INT-2026-000025,Data Analytics & Visualization,Project Planning,1,2026-10-31,2026-11-02,,Not Started,Pending
+INT-2026-000025-T02,INT-2026-000025,Data Analytics & Visualization,Research and Analysis,1,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000025-T03,INT-2026-000025,Data Analytics & Visualization,Task Implementation,2,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000025-T04,INT-2026-000025,Data Analytics & Visualization,Progress Evaluation,2,2026-11-10,2026-11-12,,Not Started,Pending
+INT-2026-000025-T05,INT-2026-000025,Data Analytics & Visualization,Final Project Development,3,2026-11-14,2026-11-16,,Not Started,Pending
+INT-2026-000025-T06,INT-2026-000025,Data Analytics & Visualization,Final Submission,3,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000026-T01,INT-2026-000026,Cloud & DevOps Engineering,Project Planning,1,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000026-T04,INT-2026-000026,Cloud & DevOps Engineering,Progress Evaluation,2,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000026-T06,INT-2026-000026,Cloud & DevOps Engineering,Final Submission,3,2026-11-24,2026-11-26,,Not Started,Pending
+INT-2026-000026-T07,INT-2026-000026,Cloud & DevOps Engineering,Project Planning,4,2026-11-28,2026-11-30,,Not Started,Pending
+INT-2026-000026-T08,INT-2026-000026,Cloud & DevOps Engineering,Research and Analysis,4,2026-12-01,2026-12-03,,Not Started,Pending
+INT-2026-000027-T01,INT-2026-000027,Software Testing & QA Automation,Project Planning,1,2026-11-08,2026-11-10,,Not Started,Pending
+INT-2026-000027-T04,INT-2026-000027,Software Testing & QA Automation,Progress Evaluation,2,2026-11-18,2026-11-20,,In Progress,Pending
+INT-2026-000027-T05,INT-2026-000027,Software Testing & QA Automation,Final Project Development,3,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000027-T06,INT-2026-000027,Software Testing & QA Automation,Final Submission,3,2026-11-25,2026-11-27,,In Progress,Pending
+INT-2026-000028-T05,INT-2026-000028,AI Chatbot & RAG Development,Final Project Development,3,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000029-T03,INT-2026-000029,Cyber Security,Task Implementation,2,2026-11-04,2026-11-06,,Not Started,Pending
+INT-2026-000029-T04,INT-2026-000029,Cyber Security,Progress Evaluation,2,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000029-T05,INT-2026-000029,Cyber Security,Final Project Development,3,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000029-T07,INT-2026-000029,Cyber Security,Project Planning,4,2026-11-18,2026-11-20,,In Progress,Pending
+INT-2026-000030-T02,INT-2026-000030,Flutter Development,Research and Analysis,1,2026-11-23,2026-11-25,,In Progress,Pending
+INT-2026-000031-T04,INT-2026-000031,UI/UX Design,Progress Evaluation,2,2026-11-06,2026-11-08,,Not Started,Pending
+INT-2026-000031-T06,INT-2026-000031,UI/UX Design,Final Submission,3,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000032-T03,INT-2026-000032,Prompt Engineering,Task Implementation,2,2026-10-08,2026-10-10,,In Progress,Pending
+INT-2026-000033-T07,INT-2026-000033,Front End Development,Project Planning,4,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000033-T09,INT-2026-000033,Front End Development,Task Implementation,5,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000034-T02,INT-2026-000034,Web Development,Research and Analysis,1,2026-10-19,2026-10-21,,In Progress,Pending
+INT-2026-000037-T02,INT-2026-000037,Python & Automation,Research and Analysis,1,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000038-T01,INT-2026-000038,GitHub & Open Source Development,Project Planning,1,2026-10-30,2026-11-01,,Not Started,Pending
+INT-2026-000038-T03,INT-2026-000038,GitHub & Open Source Development,Task Implementation,2,2026-11-06,2026-11-08,,Not Started,Pending
+INT-2026-000038-T05,INT-2026-000038,GitHub & Open Source Development,Final Project Development,3,2026-11-13,2026-11-15,,Not Started,Pending
+INT-2026-000038-T06,INT-2026-000038,GitHub & Open Source Development,Final Submission,3,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000039-T01,INT-2026-000039,AI Workflow Automation,Project Planning,1,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000039-T03,INT-2026-000039,AI Workflow Automation,Task Implementation,2,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000041-T01,INT-2026-000041,Cloud & DevOps Engineering,Project Planning,1,2026-11-04,2026-11-06,,Not Started,Pending
+INT-2026-000041-T02,INT-2026-000041,Cloud & DevOps Engineering,Research and Analysis,1,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000041-T03,INT-2026-000041,Cloud & DevOps Engineering,Task Implementation,2,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000041-T05,INT-2026-000041,Cloud & DevOps Engineering,Final Project Development,3,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000041-T06,INT-2026-000041,Cloud & DevOps Engineering,Final Submission,3,2026-11-21,2026-11-23,,Not Started,Pending
+INT-2026-000044-T04,INT-2026-000044,Cyber Security,Progress Evaluation,2,2026-10-15,2026-10-17,,Not Started,Pending
+INT-2026-000044-T09,INT-2026-000044,Cyber Security,Task Implementation,5,2026-11-02,2026-11-04,,Not Started,Pending
+INT-2026-000044-T11,INT-2026-000044,Cyber Security,Final Project Development,6,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000045-T01,INT-2026-000045,Flutter Development,Project Planning,1,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000045-T02,INT-2026-000045,Flutter Development,Research and Analysis,1,2026-11-23,2026-11-25,,In Progress,Pending
+INT-2026-000046-T04,INT-2026-000046,UI/UX Design,Progress Evaluation,2,2026-11-30,2026-12-02,,In Progress,Pending
+INT-2026-000047-T08,INT-2026-000047,Prompt Engineering,Research and Analysis,4,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000048-T08,INT-2026-000048,Front End Development,Research and Analysis,4,2026-10-25,2026-10-27,,Not Started,Pending
+INT-2026-000050-T01,INT-2026-000050,Artificial Intelligence & Machine Learning,Project Planning,1,2026-10-14,2026-10-16,,Not Started,Pending
+INT-2026-000050-T03,INT-2026-000050,Artificial Intelligence & Machine Learning,Task Implementation,2,2026-10-21,2026-10-23,,Not Started,Pending
+INT-2026-000050-T06,INT-2026-000050,Artificial Intelligence & Machine Learning,Final Submission,3,2026-10-31,2026-11-02,,In Progress,Pending
+INT-2026-000051-T03,INT-2026-000051,Backend Development with Supabase,Task Implementation,2,2026-10-09,2026-10-11,,Not Started,Pending
+INT-2026-000051-T05,INT-2026-000051,Backend Development with Supabase,Final Project Development,3,2026-10-16,2026-10-18,,Not Started,Pending
+INT-2026-000052-T01,INT-2026-000052,Python & Automation,Project Planning,1,2026-10-22,2026-10-24,,In Progress,Pending
+INT-2026-000054-T05,INT-2026-000054,AI Workflow Automation,Final Project Development,3,2026-12-02,2026-12-04,,In Progress,Pending
+INT-2026-000056-T02,INT-2026-000056,Cloud & DevOps Engineering,Research and Analysis,1,2026-11-21,2026-11-23,,Not Started,Pending
+INT-2026-000056-T03,INT-2026-000056,Cloud & DevOps Engineering,Task Implementation,2,2026-11-25,2026-11-27,,In Progress,Pending
+INT-2026-000056-T04,INT-2026-000056,Cloud & DevOps Engineering,Progress Evaluation,2,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000056-T05,INT-2026-000056,Cloud & DevOps Engineering,Final Project Development,3,2026-12-02,2026-12-04,,Not Started,Pending
+INT-2026-000057-T02,INT-2026-000057,Software Testing & QA Automation,Research and Analysis,1,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000057-T06,INT-2026-000057,Software Testing & QA Automation,Final Submission,3,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000058-T02,INT-2026-000058,AI Chatbot & RAG Development,Research and Analysis,1,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000058-T05,INT-2026-000058,AI Chatbot & RAG Development,Final Project Development,3,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000058-T06,INT-2026-000058,AI Chatbot & RAG Development,Final Submission,3,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000059-T02,INT-2026-000059,Cyber Security,Research and Analysis,1,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000059-T04,INT-2026-000059,Cyber Security,Progress Evaluation,2,2026-11-24,2026-11-26,,Not Started,Pending
+INT-2026-000059-T05,INT-2026-000059,Cyber Security,Final Project Development,3,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000059-T06,INT-2026-000059,Cyber Security,Final Submission,3,2026-12-01,2026-12-03,,Not Started,Pending
+INT-2026-000060-T01,INT-2026-000060,Flutter Development,Project Planning,1,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000060-T02,INT-2026-000060,Flutter Development,Research and Analysis,1,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000060-T03,INT-2026-000060,Flutter Development,Task Implementation,2,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000061-T01,INT-2026-000061,UI/UX Design,Project Planning,1,2026-10-25,2026-10-27,,Not Started,Pending
+INT-2026-000061-T03,INT-2026-000061,UI/UX Design,Task Implementation,2,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000061-T06,INT-2026-000061,UI/UX Design,Final Submission,3,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000062-T01,INT-2026-000062,Prompt Engineering,Project Planning,1,2026-10-11,2026-10-13,,In Progress,Pending
+INT-2026-000062-T07,INT-2026-000062,Prompt Engineering,Project Planning,4,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000063-T07,INT-2026-000063,Front End Development,Project Planning,4,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000063-T08,INT-2026-000063,Front End Development,Research and Analysis,4,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000064-T01,INT-2026-000064,Web Development,Project Planning,1,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000064-T04,INT-2026-000064,Web Development,Progress Evaluation,2,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000064-T05,INT-2026-000064,Web Development,Final Project Development,3,2026-12-01,2026-12-03,,In Progress,Pending
+INT-2026-000065-T01,INT-2026-000065,Artificial Intelligence & Machine Learning,Project Planning,1,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000065-T04,INT-2026-000065,Artificial Intelligence & Machine Learning,Progress Evaluation,2,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000065-T05,INT-2026-000065,Artificial Intelligence & Machine Learning,Final Project Development,3,2026-11-26,2026-11-28,,Not Started,Pending
+INT-2026-000065-T06,INT-2026-000065,Artificial Intelligence & Machine Learning,Final Submission,3,2026-11-29,2026-12-01,,In Progress,Pending
+INT-2026-000066-T05,INT-2026-000066,Backend Development with Supabase,Final Project Development,3,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000067-T02,INT-2026-000067,Python & Automation,Research and Analysis,1,2026-10-04,2026-10-06,,Not Started,Pending
+INT-2026-000067-T03,INT-2026-000067,Python & Automation,Task Implementation,2,2026-10-08,2026-10-10,,Not Started,Pending
+INT-2026-000067-T04,INT-2026-000067,Python & Automation,Progress Evaluation,2,2026-10-11,2026-10-13,,Not Started,Pending
+INT-2026-000067-T07,INT-2026-000067,Python & Automation,Project Planning,4,2026-10-22,2026-10-24,,In Progress,Pending
+INT-2026-000067-T08,INT-2026-000067,Python & Automation,Research and Analysis,4,2026-10-25,2026-10-27,,Not Started,Pending
+INT-2026-000068-T03,INT-2026-000068,GitHub & Open Source Development,Task Implementation,2,2026-11-02,2026-11-04,,Not Started,Pending
+INT-2026-000068-T05,INT-2026-000068,GitHub & Open Source Development,Final Project Development,3,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000068-T06,INT-2026-000068,GitHub & Open Source Development,Final Submission,3,2026-11-12,2026-11-14,,In Progress,Pending
+INT-2026-000068-T08,INT-2026-000068,GitHub & Open Source Development,Research and Analysis,4,2026-11-19,2026-11-21,,Not Started,Pending
+INT-2026-000069-T04,INT-2026-000069,AI Workflow Automation,Progress Evaluation,2,2026-10-30,2026-11-01,,In Progress,Pending
+INT-2026-000069-T06,INT-2026-000069,AI Workflow Automation,Final Submission,3,2026-11-06,2026-11-08,,Not Started,Pending
+INT-2026-000070-T07,INT-2026-000070,Data Analytics & Visualization,Project Planning,4,2026-10-24,2026-10-26,,In Progress,Pending
+INT-2026-000070-T11,INT-2026-000070,Data Analytics & Visualization,Final Project Development,6,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000071-T01,INT-2026-000071,Cloud & DevOps Engineering,Project Planning,1,2026-11-10,2026-11-12,,Not Started,Pending
+INT-2026-000071-T05,INT-2026-000071,Cloud & DevOps Engineering,Final Project Development,3,2026-11-24,2026-11-26,,Not Started,Pending
+INT-2026-000072-T01,INT-2026-000072,Software Testing & QA Automation,Project Planning,1,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000072-T02,INT-2026-000072,Software Testing & QA Automation,Research and Analysis,1,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000072-T04,INT-2026-000072,Software Testing & QA Automation,Progress Evaluation,2,2026-11-23,2026-11-25,,In Progress,Pending
+INT-2026-000072-T06,INT-2026-000072,Software Testing & QA Automation,Final Submission,3,2026-11-30,2026-12-02,,In Progress,Pending
+INT-2026-000074-T06,INT-2026-000074,Cyber Security,Final Submission,3,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000075-T02,INT-2026-000075,Flutter Development,Research and Analysis,1,2026-10-27,2026-10-29,,Not Started,Pending
+INT-2026-000075-T05,INT-2026-000075,Flutter Development,Final Project Development,3,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000076-T01,INT-2026-000076,UI/UX Design,Project Planning,1,2026-10-26,2026-10-28,,In Progress,Pending
+INT-2026-000077-T01,INT-2026-000077,Prompt Engineering,Project Planning,1,2026-10-28,2026-10-30,,In Progress,Pending
+INT-2026-000077-T07,INT-2026-000077,Prompt Engineering,Project Planning,4,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000078-T02,INT-2026-000078,Front End Development,Research and Analysis,1,2026-11-19,2026-11-21,,In Progress,Pending
+INT-2026-000078-T04,INT-2026-000078,Front End Development,Progress Evaluation,2,2026-11-26,2026-11-28,,Not Started,Pending
+INT-2026-000079-T01,INT-2026-000079,Web Development,Project Planning,1,2026-10-05,2026-10-07,,In Progress,Pending
+INT-2026-000079-T02,INT-2026-000079,Web Development,Research and Analysis,1,2026-10-08,2026-10-10,,Not Started,Pending
+INT-2026-000079-T05,INT-2026-000079,Web Development,Final Project Development,3,2026-10-19,2026-10-21,,Not Started,Pending
+INT-2026-000079-T06,INT-2026-000079,Web Development,Final Submission,3,2026-10-22,2026-10-24,,In Progress,Pending
+INT-2026-000080-T03,INT-2026-000080,Artificial Intelligence & Machine Learning,Task Implementation,2,2026-11-19,2026-11-21,,In Progress,Pending
+INT-2026-000080-T06,INT-2026-000080,Artificial Intelligence & Machine Learning,Final Submission,3,2026-11-29,2026-12-01,,Not Started,Pending
+INT-2026-000081-T01,INT-2026-000081,Backend Development with Supabase,Project Planning,1,2026-10-01,2026-10-03,,In Progress,Pending
+INT-2026-000081-T05,INT-2026-000081,Backend Development with Supabase,Final Project Development,3,2026-10-15,2026-10-17,,In Progress,Pending
+INT-2026-000082-T03,INT-2026-000082,Python & Automation,Task Implementation,2,2026-10-12,2026-10-14,,In Progress,Pending
+INT-2026-000082-T04,INT-2026-000082,Python & Automation,Progress Evaluation,2,2026-10-15,2026-10-17,,In Progress,Pending
+INT-2026-000082-T08,INT-2026-000082,Python & Automation,Research and Analysis,4,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000083-T07,INT-2026-000083,GitHub & Open Source Development,Project Planning,4,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000084-T03,INT-2026-000084,AI Workflow Automation,Task Implementation,2,2026-11-05,2026-11-07,,In Progress,Pending
+INT-2026-000084-T04,INT-2026-000084,AI Workflow Automation,Progress Evaluation,2,2026-11-08,2026-11-10,,Not Started,Pending
+INT-2026-000084-T05,INT-2026-000084,AI Workflow Automation,Final Project Development,3,2026-11-12,2026-11-14,,In Progress,Pending
+INT-2026-000084-T06,INT-2026-000084,AI Workflow Automation,Final Submission,3,2026-11-15,2026-11-17,,Not Started,Pending
+INT-2026-000084-T08,INT-2026-000084,AI Workflow Automation,Research and Analysis,4,2026-11-22,2026-11-24,,Not Started,Pending
+INT-2026-000085-T01,INT-2026-000085,Data Analytics & Visualization,Project Planning,1,2026-10-15,2026-10-17,,Not Started,Pending
+INT-2026-000085-T06,INT-2026-000085,Data Analytics & Visualization,Final Submission,3,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000087-T03,INT-2026-000087,Software Testing & QA Automation,Task Implementation,2,2026-10-28,2026-10-30,,In Progress,Pending
+INT-2026-000088-T02,INT-2026-000088,AI Chatbot & RAG Development,Research and Analysis,1,2026-10-20,2026-10-22,,In Progress,Pending
+INT-2026-000088-T05,INT-2026-000088,AI Chatbot & RAG Development,Final Project Development,3,2026-10-31,2026-11-02,,In Progress,Pending
+INT-2026-000088-T06,INT-2026-000088,AI Chatbot & RAG Development,Final Submission,3,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000089-T03,INT-2026-000089,Cyber Security,Task Implementation,2,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000089-T05,INT-2026-000089,Cyber Security,Final Project Development,3,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000090-T01,INT-2026-000090,Flutter Development,Project Planning,1,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000090-T04,INT-2026-000090,Flutter Development,Progress Evaluation,2,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000092-T04,INT-2026-000092,Prompt Engineering,Progress Evaluation,2,2026-11-15,2026-11-17,,Not Started,Pending
+INT-2026-000092-T05,INT-2026-000092,Prompt Engineering,Final Project Development,3,2026-11-19,2026-11-21,,Not Started,Pending
+INT-2026-000093-T02,INT-2026-000093,Front End Development,Research and Analysis,1,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000093-T04,INT-2026-000093,Front End Development,Progress Evaluation,2,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000093-T08,INT-2026-000093,Front End Development,Research and Analysis,4,2026-11-30,2026-12-02,,Not Started,Pending
+INT-2026-000094-T06,INT-2026-000094,Web Development,Final Submission,3,2026-11-19,2026-11-21,,In Progress,Pending
+INT-2026-000095-T01,INT-2026-000095,Artificial Intelligence & Machine Learning,Project Planning,1,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000095-T05,INT-2026-000095,Artificial Intelligence & Machine Learning,Final Project Development,3,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000095-T10,INT-2026-000095,Artificial Intelligence & Machine Learning,Progress Evaluation,5,2026-11-29,2026-12-01,,In Progress,Pending
+INT-2026-000095-T11,INT-2026-000095,Artificial Intelligence & Machine Learning,Final Project Development,6,2026-12-03,2026-12-05,,Not Started,Pending
+INT-2026-000096-T02,INT-2026-000096,Backend Development with Supabase,Research and Analysis,1,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000097-T04,INT-2026-000097,Python & Automation,Progress Evaluation,2,2026-10-23,2026-10-25,,In Progress,Pending
+INT-2026-000097-T07,INT-2026-000097,Python & Automation,Project Planning,4,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000098-T01,INT-2026-000098,GitHub & Open Source Development,Project Planning,1,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000099-T02,INT-2026-000099,AI Workflow Automation,Research and Analysis,1,2026-10-11,2026-10-13,,Not Started,Pending
+INT-2026-000099-T05,INT-2026-000099,AI Workflow Automation,Final Project Development,3,2026-10-22,2026-10-24,,Not Started,Pending
+INT-2026-000099-T06,INT-2026-000099,AI Workflow Automation,Final Submission,3,2026-10-25,2026-10-27,,Not Started,Pending
+INT-2026-000099-T07,INT-2026-000099,AI Workflow Automation,Project Planning,4,2026-10-29,2026-10-31,,Not Started,Pending
+INT-2026-000100-T03,INT-2026-000100,Data Analytics & Visualization,Task Implementation,2,2026-11-08,2026-11-10,,Not Started,Pending
+INT-2026-000100-T04,INT-2026-000100,Data Analytics & Visualization,Progress Evaluation,2,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000101-T05,INT-2026-000101,Cloud & DevOps Engineering,Final Project Development,3,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000101-T07,INT-2026-000101,Cloud & DevOps Engineering,Project Planning,4,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000102-T03,INT-2026-000102,Software Testing & QA Automation,Task Implementation,2,2026-11-25,2026-11-27,,Not Started,Pending
+INT-2026-000102-T04,INT-2026-000102,Software Testing & QA Automation,Progress Evaluation,2,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000103-T06,INT-2026-000103,AI Chatbot & RAG Development,Final Submission,3,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000104-T02,INT-2026-000104,Cyber Security,Research and Analysis,1,2026-10-11,2026-10-13,,Not Started,Pending
+INT-2026-000104-T05,INT-2026-000104,Cyber Security,Final Project Development,3,2026-10-22,2026-10-24,,In Progress,Pending
+INT-2026-000104-T08,INT-2026-000104,Cyber Security,Research and Analysis,4,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000105-T05,INT-2026-000105,Flutter Development,Final Project Development,3,2026-10-26,2026-10-28,,In Progress,Pending
+INT-2026-000106-T02,INT-2026-000106,UI/UX Design,Research and Analysis,1,2026-10-22,2026-10-24,,In Progress,Pending
+INT-2026-000106-T03,INT-2026-000106,UI/UX Design,Task Implementation,2,2026-10-26,2026-10-28,,Not Started,Pending
+INT-2026-000106-T06,INT-2026-000106,UI/UX Design,Final Submission,3,2026-11-05,2026-11-07,,In Progress,Pending
+INT-2026-000108-T01,INT-2026-000108,Front End Development,Project Planning,1,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000108-T03,INT-2026-000108,Front End Development,Task Implementation,2,2026-11-19,2026-11-21,,Not Started,Pending
+INT-2026-000108-T05,INT-2026-000108,Front End Development,Final Project Development,3,2026-11-26,2026-11-28,,Not Started,Pending
+INT-2026-000108-T06,INT-2026-000108,Front End Development,Final Submission,3,2026-11-29,2026-12-01,,Not Started,Pending
+INT-2026-000109-T01,INT-2026-000109,Web Development,Project Planning,1,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000109-T02,INT-2026-000109,Web Development,Research and Analysis,1,2026-11-21,2026-11-23,,In Progress,Pending
+INT-2026-000111-T02,INT-2026-000111,Backend Development with Supabase,Research and Analysis,1,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000111-T04,INT-2026-000111,Backend Development with Supabase,Progress Evaluation,2,2026-11-05,2026-11-07,,In Progress,Pending
+INT-2026-000111-T06,INT-2026-000111,Backend Development with Supabase,Final Submission,3,2026-11-12,2026-11-14,,In Progress,Pending
+INT-2026-000112-T06,INT-2026-000112,Python & Automation,Final Submission,3,2026-11-03,2026-11-05,,Not Started,Pending
+INT-2026-000112-T07,INT-2026-000112,Python & Automation,Project Planning,4,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000114-T06,INT-2026-000114,AI Workflow Automation,Final Submission,3,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000114-T08,INT-2026-000114,AI Workflow Automation,Research and Analysis,4,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000115-T02,INT-2026-000115,Data Analytics & Visualization,Research and Analysis,1,2026-11-10,2026-11-12,,Not Started,Pending
+INT-2026-000115-T03,INT-2026-000115,Data Analytics & Visualization,Task Implementation,2,2026-11-14,2026-11-16,,Not Started,Pending
+INT-2026-000116-T04,INT-2026-000116,Cloud & DevOps Engineering,Progress Evaluation,2,2026-10-31,2026-11-02,,In Progress,Pending
+INT-2026-000117-T01,INT-2026-000117,Software Testing & QA Automation,Project Planning,1,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000117-T07,INT-2026-000117,Software Testing & QA Automation,Project Planning,4,2026-11-24,2026-11-26,,In Progress,Pending
+INT-2026-000118-T01,INT-2026-000118,AI Chatbot & RAG Development,Project Planning,1,2026-11-09,2026-11-11,,Not Started,Pending
+INT-2026-000118-T03,INT-2026-000118,AI Chatbot & RAG Development,Task Implementation,2,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000118-T05,INT-2026-000118,AI Chatbot & RAG Development,Final Project Development,3,2026-11-23,2026-11-25,,In Progress,Pending
+INT-2026-000118-T07,INT-2026-000118,AI Chatbot & RAG Development,Project Planning,4,2026-11-30,2026-12-02,,Not Started,Pending
+INT-2026-000119-T01,INT-2026-000119,Cyber Security,Project Planning,1,2026-11-04,2026-11-06,,Not Started,Pending
+INT-2026-000119-T02,INT-2026-000119,Cyber Security,Research and Analysis,1,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000119-T03,INT-2026-000119,Cyber Security,Task Implementation,2,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000119-T06,INT-2026-000119,Cyber Security,Final Submission,3,2026-11-21,2026-11-23,,In Progress,Pending
+INT-2026-000119-T09,INT-2026-000119,Cyber Security,Task Implementation,5,2026-12-02,2026-12-04,,Not Started,Pending
+INT-2026-000120-T02,INT-2026-000120,Flutter Development,Research and Analysis,1,2026-11-23,2026-11-25,,In Progress,Pending
+INT-2026-000121-T05,INT-2026-000121,UI/UX Design,Final Project Development,3,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000122-T05,INT-2026-000122,Prompt Engineering,Final Project Development,3,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000122-T06,INT-2026-000122,Prompt Engineering,Final Submission,3,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000122-T09,INT-2026-000122,Prompt Engineering,Task Implementation,5,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000123-T02,INT-2026-000123,Front End Development,Research and Analysis,1,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000123-T03,INT-2026-000123,Front End Development,Task Implementation,2,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000123-T08,INT-2026-000123,Front End Development,Research and Analysis,4,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000125-T04,INT-2026-000125,Artificial Intelligence & Machine Learning,Progress Evaluation,2,2026-10-19,2026-10-21,,In Progress,Pending
+INT-2026-000126-T03,INT-2026-000126,Backend Development with Supabase,Task Implementation,2,2026-11-13,2026-11-15,,Not Started,Pending
+INT-2026-000126-T04,INT-2026-000126,Backend Development with Supabase,Progress Evaluation,2,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000126-T05,INT-2026-000126,Backend Development with Supabase,Final Project Development,3,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000126-T08,INT-2026-000126,Backend Development with Supabase,Research and Analysis,4,2026-11-30,2026-12-02,,In Progress,Pending
+INT-2026-000127-T05,INT-2026-000127,Python & Automation,Final Project Development,3,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000127-T06,INT-2026-000127,Python & Automation,Final Submission,3,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000128-T05,INT-2026-000128,GitHub & Open Source Development,Final Project Development,3,2026-11-23,2026-11-25,,In Progress,Pending
+INT-2026-000129-T01,INT-2026-000129,AI Workflow Automation,Project Planning,1,2026-10-05,2026-10-07,,In Progress,Pending
+INT-2026-000129-T05,INT-2026-000129,AI Workflow Automation,Final Project Development,3,2026-10-19,2026-10-21,,Not Started,Pending
+INT-2026-000129-T07,INT-2026-000129,AI Workflow Automation,Project Planning,4,2026-10-26,2026-10-28,,Not Started,Pending
+INT-2026-000130-T02,INT-2026-000130,Data Analytics & Visualization,Research and Analysis,1,2026-10-18,2026-10-20,,Not Started,Pending
+INT-2026-000130-T04,INT-2026-000130,Data Analytics & Visualization,Progress Evaluation,2,2026-10-25,2026-10-27,,In Progress,Pending
+INT-2026-000130-T05,INT-2026-000130,Data Analytics & Visualization,Final Project Development,3,2026-10-29,2026-10-31,,Not Started,Pending
+INT-2026-000131-T01,INT-2026-000131,Cloud & DevOps Engineering,Project Planning,1,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000131-T02,INT-2026-000131,Cloud & DevOps Engineering,Research and Analysis,1,2026-11-23,2026-11-25,,Not Started,Pending
+INT-2026-000131-T04,INT-2026-000131,Cloud & DevOps Engineering,Progress Evaluation,2,2026-11-30,2026-12-02,,Not Started,Pending
+INT-2026-000132-T04,INT-2026-000132,Software Testing & QA Automation,Progress Evaluation,2,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000132-T07,INT-2026-000132,Software Testing & QA Automation,Project Planning,4,2026-11-12,2026-11-14,,In Progress,Pending
+INT-2026-000133-T06,INT-2026-000133,AI Chatbot & RAG Development,Final Submission,3,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000135-T05,INT-2026-000135,Flutter Development,Final Project Development,3,2026-12-03,2026-12-05,,Not Started,Pending
+INT-2026-000136-T01,INT-2026-000136,UI/UX Design,Project Planning,1,2026-10-30,2026-11-01,,Not Started,Pending
+INT-2026-000136-T02,INT-2026-000136,UI/UX Design,Research and Analysis,1,2026-11-02,2026-11-04,,Not Started,Pending
+INT-2026-000136-T03,INT-2026-000136,UI/UX Design,Task Implementation,2,2026-11-06,2026-11-08,,Not Started,Pending
+INT-2026-000136-T05,INT-2026-000136,UI/UX Design,Final Project Development,3,2026-11-13,2026-11-15,,Not Started,Pending
+INT-2026-000136-T06,INT-2026-000136,UI/UX Design,Final Submission,3,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000137-T07,INT-2026-000137,Prompt Engineering,Project Planning,4,2026-11-25,2026-11-27,,In Progress,Pending
+INT-2026-000139-T09,INT-2026-000139,Web Development,Task Implementation,5,2026-11-19,2026-11-21,,Not Started,Pending
+INT-2026-000139-T10,INT-2026-000139,Web Development,Progress Evaluation,5,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000140-T06,INT-2026-000140,Artificial Intelligence & Machine Learning,Final Submission,3,2026-11-05,2026-11-07,,In Progress,Pending
+INT-2026-000141-T02,INT-2026-000141,Backend Development with Supabase,Research and Analysis,1,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000143-T02,INT-2026-000143,GitHub & Open Source Development,Research and Analysis,1,2026-10-23,2026-10-25,,In Progress,Pending
+INT-2026-000143-T04,INT-2026-000143,GitHub & Open Source Development,Progress Evaluation,2,2026-10-30,2026-11-01,,In Progress,Pending
+INT-2026-000146-T02,INT-2026-000146,Cloud & DevOps Engineering,Research and Analysis,1,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000146-T05,INT-2026-000146,Cloud & DevOps Engineering,Final Project Development,3,2026-11-24,2026-11-26,,In Progress,Pending
+INT-2026-000147-T05,INT-2026-000147,Software Testing & QA Automation,Final Project Development,3,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000148-T01,INT-2026-000148,AI Chatbot & RAG Development,Project Planning,1,2026-10-23,2026-10-25,,In Progress,Pending
+INT-2026-000148-T02,INT-2026-000148,AI Chatbot & RAG Development,Research and Analysis,1,2026-10-26,2026-10-28,,Not Started,Pending
+INT-2026-000148-T05,INT-2026-000148,AI Chatbot & RAG Development,Final Project Development,3,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000148-T06,INT-2026-000148,AI Chatbot & RAG Development,Final Submission,3,2026-11-09,2026-11-11,,Not Started,Pending
+INT-2026-000148-T07,INT-2026-000148,AI Chatbot & RAG Development,Project Planning,4,2026-11-13,2026-11-15,,Not Started,Pending
+INT-2026-000148-T11,INT-2026-000148,AI Chatbot & RAG Development,Final Project Development,6,2026-11-27,2026-11-29,,Not Started,Pending
+INT-2026-000148-T12,INT-2026-000148,AI Chatbot & RAG Development,Final Submission,6,2026-11-30,2026-12-02,,In Progress,Pending
+INT-2026-000149-T01,INT-2026-000149,Cyber Security,Project Planning,1,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000149-T06,INT-2026-000149,Cyber Security,Final Submission,3,2026-11-22,2026-11-24,,Not Started,Pending
+INT-2026-000149-T08,INT-2026-000149,Cyber Security,Research and Analysis,4,2026-11-29,2026-12-01,,Not Started,Pending
+INT-2026-000150-T01,INT-2026-000150,Flutter Development,Project Planning,1,2026-10-30,2026-11-01,,In Progress,Pending
+INT-2026-000150-T03,INT-2026-000150,Flutter Development,Task Implementation,2,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000151-T02,INT-2026-000151,UI/UX Design,Research and Analysis,1,2026-10-14,2026-10-16,,In Progress,Pending
+INT-2026-000151-T07,INT-2026-000151,UI/UX Design,Project Planning,4,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000151-T08,INT-2026-000151,UI/UX Design,Research and Analysis,4,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000152-T01,INT-2026-000152,Prompt Engineering,Project Planning,1,2026-10-04,2026-10-06,,In Progress,Pending
+INT-2026-000152-T05,INT-2026-000152,Prompt Engineering,Final Project Development,3,2026-10-18,2026-10-20,,In Progress,Pending
+INT-2026-000155-T02,INT-2026-000155,Artificial Intelligence & Machine Learning,Research and Analysis,1,2026-10-24,2026-10-26,,Not Started,Pending
+INT-2026-000155-T06,INT-2026-000155,Artificial Intelligence & Machine Learning,Final Submission,3,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000155-T07,INT-2026-000155,Artificial Intelligence & Machine Learning,Project Planning,4,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000157-T04,INT-2026-000157,Python & Automation,Progress Evaluation,2,2026-10-11,2026-10-13,,Not Started,Pending
+INT-2026-000157-T06,INT-2026-000157,Python & Automation,Final Submission,3,2026-10-18,2026-10-20,,Not Started,Pending
+INT-2026-000158-T02,INT-2026-000158,GitHub & Open Source Development,Research and Analysis,1,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000159-T03,INT-2026-000159,AI Workflow Automation,Task Implementation,2,2026-10-25,2026-10-27,,Not Started,Pending
+INT-2026-000159-T09,INT-2026-000159,AI Workflow Automation,Task Implementation,5,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000159-T11,INT-2026-000159,AI Workflow Automation,Final Project Development,6,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000159-T12,INT-2026-000159,AI Workflow Automation,Final Submission,6,2026-11-25,2026-11-27,,Not Started,Pending
+INT-2026-000160-T03,INT-2026-000160,Data Analytics & Visualization,Task Implementation,2,2026-10-17,2026-10-19,,In Progress,Pending
+INT-2026-000162-T02,INT-2026-000162,Software Testing & QA Automation,Research and Analysis,1,2026-10-22,2026-10-24,,Not Started,Pending
+INT-2026-000162-T06,INT-2026-000162,Software Testing & QA Automation,Final Submission,3,2026-11-05,2026-11-07,,In Progress,Pending
+INT-2026-000163-T01,INT-2026-000163,AI Chatbot & RAG Development,Project Planning,1,2026-10-10,2026-10-12,,Not Started,Pending
+INT-2026-000163-T05,INT-2026-000163,AI Chatbot & RAG Development,Final Project Development,3,2026-10-24,2026-10-26,,Not Started,Pending
+INT-2026-000163-T09,INT-2026-000163,AI Chatbot & RAG Development,Task Implementation,5,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000163-T10,INT-2026-000163,AI Chatbot & RAG Development,Progress Evaluation,5,2026-11-10,2026-11-12,,In Progress,Pending
+INT-2026-000163-T12,INT-2026-000163,AI Chatbot & RAG Development,Final Submission,6,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000164-T04,INT-2026-000164,Cyber Security,Progress Evaluation,2,2026-11-26,2026-11-28,,Not Started,Pending
+INT-2026-000164-T06,INT-2026-000164,Cyber Security,Final Submission,3,2026-12-03,2026-12-05,,Not Started,Pending
+INT-2026-000166-T08,INT-2026-000166,UI/UX Design,Research and Analysis,4,2026-11-30,2026-12-02,,In Progress,Pending
+INT-2026-000167-T06,INT-2026-000167,Prompt Engineering,Final Submission,3,2026-10-20,2026-10-22,,In Progress,Pending
+INT-2026-000168-T01,INT-2026-000168,Front End Development,Project Planning,1,2026-10-09,2026-10-11,,Not Started,Pending
+INT-2026-000168-T03,INT-2026-000168,Front End Development,Task Implementation,2,2026-10-16,2026-10-18,,Not Started,Pending
+INT-2026-000168-T04,INT-2026-000168,Front End Development,Progress Evaluation,2,2026-10-19,2026-10-21,,Not Started,Pending
+INT-2026-000168-T05,INT-2026-000168,Front End Development,Final Project Development,3,2026-10-23,2026-10-25,,Not Started,Pending
+INT-2026-000168-T06,INT-2026-000168,Front End Development,Final Submission,3,2026-10-26,2026-10-28,,Not Started,Pending
+INT-2026-000170-T03,INT-2026-000170,Artificial Intelligence & Machine Learning,Task Implementation,2,2026-11-23,2026-11-25,,Not Started,Pending
+INT-2026-000170-T04,INT-2026-000170,Artificial Intelligence & Machine Learning,Progress Evaluation,2,2026-11-26,2026-11-28,,In Progress,Pending
+INT-2026-000171-T04,INT-2026-000171,Backend Development with Supabase,Progress Evaluation,2,2026-11-08,2026-11-10,,In Progress,Pending
+INT-2026-000171-T06,INT-2026-000171,Backend Development with Supabase,Final Submission,3,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000172-T05,INT-2026-000172,Python & Automation,Final Project Development,3,2026-11-09,2026-11-11,,Not Started,Pending
+INT-2026-000172-T06,INT-2026-000172,Python & Automation,Final Submission,3,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000173-T01,INT-2026-000173,GitHub & Open Source Development,Project Planning,1,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000173-T02,INT-2026-000173,GitHub & Open Source Development,Research and Analysis,1,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000174-T02,INT-2026-000174,AI Workflow Automation,Research and Analysis,1,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000174-T07,INT-2026-000174,AI Workflow Automation,Project Planning,4,2026-11-19,2026-11-21,,In Progress,Pending
+INT-2026-000175-T04,INT-2026-000175,Data Analytics & Visualization,Progress Evaluation,2,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000175-T05,INT-2026-000175,Data Analytics & Visualization,Final Project Development,3,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000175-T06,INT-2026-000175,Data Analytics & Visualization,Final Submission,3,2026-11-23,2026-11-25,,Not Started,Pending
+INT-2026-000175-T07,INT-2026-000175,Data Analytics & Visualization,Project Planning,4,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000177-T01,INT-2026-000177,Software Testing & QA Automation,Project Planning,1,2026-10-01,2026-10-03,,In Progress,Pending
+INT-2026-000177-T04,INT-2026-000177,Software Testing & QA Automation,Progress Evaluation,2,2026-10-11,2026-10-13,,In Progress,Pending
+INT-2026-000177-T05,INT-2026-000177,Software Testing & QA Automation,Final Project Development,3,2026-10-15,2026-10-17,,In Progress,Pending
+INT-2026-000178-T03,INT-2026-000178,AI Chatbot & RAG Development,Task Implementation,2,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000178-T04,INT-2026-000178,AI Chatbot & RAG Development,Progress Evaluation,2,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000178-T08,INT-2026-000178,AI Chatbot & RAG Development,Research and Analysis,4,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000179-T05,INT-2026-000179,Cyber Security,Final Project Development,3,2026-10-29,2026-10-31,,Not Started,Pending
+INT-2026-000179-T06,INT-2026-000179,Cyber Security,Final Submission,3,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000180-T02,INT-2026-000180,Flutter Development,Research and Analysis,1,2026-10-18,2026-10-20,,In Progress,Pending
+INT-2026-000180-T05,INT-2026-000180,Flutter Development,Final Project Development,3,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000180-T07,INT-2026-000180,Flutter Development,Project Planning,4,2026-11-05,2026-11-07,,In Progress,Pending
+INT-2026-000181-T01,INT-2026-000181,UI/UX Design,Project Planning,1,2026-10-05,2026-10-07,,In Progress,Pending
+INT-2026-000182-T02,INT-2026-000182,Prompt Engineering,Research and Analysis,1,2026-10-18,2026-10-20,,Not Started,Pending
+INT-2026-000182-T04,INT-2026-000182,Prompt Engineering,Progress Evaluation,2,2026-10-25,2026-10-27,,In Progress,Pending
+INT-2026-000182-T05,INT-2026-000182,Prompt Engineering,Final Project Development,3,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000182-T06,INT-2026-000182,Prompt Engineering,Final Submission,3,2026-11-01,2026-11-03,,Not Started,Pending
+INT-2026-000182-T07,INT-2026-000182,Prompt Engineering,Project Planning,4,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000182-T08,INT-2026-000182,Prompt Engineering,Research and Analysis,4,2026-11-08,2026-11-10,,Not Started,Pending
+INT-2026-000183-T04,INT-2026-000183,Front End Development,Progress Evaluation,2,2026-11-05,2026-11-07,,In Progress,Pending
+INT-2026-000183-T07,INT-2026-000183,Front End Development,Project Planning,4,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000184-T04,INT-2026-000184,Web Development,Progress Evaluation,2,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000184-T07,INT-2026-000184,Web Development,Project Planning,4,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000184-T08,INT-2026-000184,Web Development,Research and Analysis,4,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000185-T04,INT-2026-000185,Artificial Intelligence & Machine Learning,Progress Evaluation,2,2026-10-21,2026-10-23,,In Progress,Pending
+INT-2026-000187-T02,INT-2026-000187,Python & Automation,Research and Analysis,1,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000187-T06,INT-2026-000187,Python & Automation,Final Submission,3,2026-11-30,2026-12-02,,Not Started,Pending
+INT-2026-000188-T06,INT-2026-000188,GitHub & Open Source Development,Final Submission,3,2026-11-18,2026-11-20,,In Progress,Pending
+INT-2026-000189-T07,INT-2026-000189,AI Workflow Automation,Project Planning,4,2026-10-25,2026-10-27,,In Progress,Pending
+INT-2026-000189-T10,INT-2026-000189,AI Workflow Automation,Progress Evaluation,5,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000191-T05,INT-2026-000191,Cloud & DevOps Engineering,Final Project Development,3,2026-11-01,2026-11-03,,Not Started,Pending
+INT-2026-000192-T02,INT-2026-000192,Software Testing & QA Automation,Research and Analysis,1,2026-10-14,2026-10-16,,In Progress,Pending
+INT-2026-000192-T03,INT-2026-000192,Software Testing & QA Automation,Task Implementation,2,2026-10-18,2026-10-20,,Not Started,Pending
+INT-2026-000192-T06,INT-2026-000192,Software Testing & QA Automation,Final Submission,3,2026-10-28,2026-10-30,,In Progress,Pending
+INT-2026-000192-T08,INT-2026-000192,Software Testing & QA Automation,Research and Analysis,4,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000192-T11,INT-2026-000192,Software Testing & QA Automation,Final Project Development,6,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000193-T01,INT-2026-000193,AI Chatbot & RAG Development,Project Planning,1,2026-10-24,2026-10-26,,Not Started,Pending
+INT-2026-000193-T02,INT-2026-000193,AI Chatbot & RAG Development,Research and Analysis,1,2026-10-27,2026-10-29,,Not Started,Pending
+INT-2026-000193-T03,INT-2026-000193,AI Chatbot & RAG Development,Task Implementation,2,2026-10-31,2026-11-02,,Not Started,Pending
+INT-2026-000193-T06,INT-2026-000193,AI Chatbot & RAG Development,Final Submission,3,2026-11-10,2026-11-12,,Not Started,Pending
+INT-2026-000193-T07,INT-2026-000193,AI Chatbot & RAG Development,Project Planning,4,2026-11-14,2026-11-16,,Not Started,Pending
+INT-2026-000193-T08,INT-2026-000193,AI Chatbot & RAG Development,Research and Analysis,4,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000194-T02,INT-2026-000194,Cyber Security,Research and Analysis,1,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000194-T03,INT-2026-000194,Cyber Security,Task Implementation,2,2026-11-19,2026-11-21,,In Progress,Pending
+INT-2026-000194-T04,INT-2026-000194,Cyber Security,Progress Evaluation,2,2026-11-22,2026-11-24,,Not Started,Pending
+INT-2026-000194-T06,INT-2026-000194,Cyber Security,Final Submission,3,2026-11-29,2026-12-01,,Not Started,Pending
+INT-2026-000195-T01,INT-2026-000195,Flutter Development,Project Planning,1,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000195-T05,INT-2026-000195,Flutter Development,Final Project Development,3,2026-12-01,2026-12-03,,In Progress,Pending
+INT-2026-000196-T05,INT-2026-000196,UI/UX Design,Final Project Development,3,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000196-T06,INT-2026-000196,UI/UX Design,Final Submission,3,2026-11-12,2026-11-14,,In Progress,Pending
+INT-2026-000196-T07,INT-2026-000196,UI/UX Design,Project Planning,4,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000197-T02,INT-2026-000197,Prompt Engineering,Research and Analysis,1,2026-10-05,2026-10-07,,Not Started,Pending
+INT-2026-000197-T04,INT-2026-000197,Prompt Engineering,Progress Evaluation,2,2026-10-12,2026-10-14,,In Progress,Pending
+INT-2026-000197-T05,INT-2026-000197,Prompt Engineering,Final Project Development,3,2026-10-16,2026-10-18,,Not Started,Pending
+INT-2026-000198-T06,INT-2026-000198,Front End Development,Final Submission,3,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000200-T05,INT-2026-000200,Artificial Intelligence & Machine Learning,Final Project Development,3,2026-11-08,2026-11-10,,In Progress,Pending
+INT-2026-000201-T01,INT-2026-000201,Backend Development with Supabase,Project Planning,1,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000202-T05,INT-2026-000202,Python & Automation,Final Project Development,3,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000204-T05,INT-2026-000204,AI Workflow Automation,Final Project Development,3,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000205-T03,INT-2026-000205,Data Analytics & Visualization,Task Implementation,2,2026-10-11,2026-10-13,,Not Started,Pending
+INT-2026-000205-T05,INT-2026-000205,Data Analytics & Visualization,Final Project Development,3,2026-10-18,2026-10-20,,Not Started,Pending
+INT-2026-000206-T02,INT-2026-000206,Cloud & DevOps Engineering,Research and Analysis,1,2026-10-26,2026-10-28,,In Progress,Pending
+INT-2026-000206-T03,INT-2026-000206,Cloud & DevOps Engineering,Task Implementation,2,2026-10-30,2026-11-01,,Not Started,Pending
+INT-2026-000206-T05,INT-2026-000206,Cloud & DevOps Engineering,Final Project Development,3,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000206-T08,INT-2026-000206,Cloud & DevOps Engineering,Research and Analysis,4,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000207-T01,INT-2026-000207,Software Testing & QA Automation,Project Planning,1,2026-10-17,2026-10-19,,Not Started,Pending
+INT-2026-000207-T02,INT-2026-000207,Software Testing & QA Automation,Research and Analysis,1,2026-10-20,2026-10-22,,Not Started,Pending
+INT-2026-000207-T06,INT-2026-000207,Software Testing & QA Automation,Final Submission,3,2026-11-03,2026-11-05,,Not Started,Pending
+INT-2026-000207-T08,INT-2026-000207,Software Testing & QA Automation,Research and Analysis,4,2026-11-10,2026-11-12,,In Progress,Pending
+INT-2026-000208-T06,INT-2026-000208,AI Chatbot & RAG Development,Final Submission,3,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000208-T09,INT-2026-000208,AI Chatbot & RAG Development,Task Implementation,5,2026-11-14,2026-11-16,,Not Started,Pending
+INT-2026-000209-T01,INT-2026-000209,Cyber Security,Project Planning,1,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000209-T04,INT-2026-000209,Cyber Security,Progress Evaluation,2,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000209-T05,INT-2026-000209,Cyber Security,Final Project Development,3,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000209-T06,INT-2026-000209,Cyber Security,Final Submission,3,2026-11-20,2026-11-22,,Not Started,Pending
+INT-2026-000210-T05,INT-2026-000210,Flutter Development,Final Project Development,3,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000211-T04,INT-2026-000211,UI/UX Design,Progress Evaluation,2,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000211-T05,INT-2026-000211,UI/UX Design,Final Project Development,3,2026-11-26,2026-11-28,,Not Started,Pending
+INT-2026-000211-T06,INT-2026-000211,UI/UX Design,Final Submission,3,2026-11-29,2026-12-01,,Not Started,Pending
+INT-2026-000211-T07,INT-2026-000211,UI/UX Design,Project Planning,4,2026-12-03,2026-12-05,,In Progress,Pending
+INT-2026-000213-T01,INT-2026-000213,Front End Development,Project Planning,1,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000213-T04,INT-2026-000213,Front End Development,Progress Evaluation,2,2026-11-13,2026-11-15,,Not Started,Pending
+INT-2026-000213-T06,INT-2026-000213,Front End Development,Final Submission,3,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000213-T08,INT-2026-000213,Front End Development,Research and Analysis,4,2026-11-27,2026-11-29,,Not Started,Pending
+INT-2026-000214-T06,INT-2026-000214,Web Development,Final Submission,3,2026-11-01,2026-11-03,,In Progress,Pending
+INT-2026-000215-T05,INT-2026-000215,Artificial Intelligence & Machine Learning,Final Project Development,3,2026-10-19,2026-10-21,,In Progress,Pending
+INT-2026-000215-T06,INT-2026-000215,Artificial Intelligence & Machine Learning,Final Submission,3,2026-10-22,2026-10-24,,In Progress,Pending
+INT-2026-000216-T05,INT-2026-000216,Backend Development with Supabase,Final Project Development,3,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000217-T05,INT-2026-000217,Python & Automation,Final Project Development,3,2026-11-10,2026-11-12,,Not Started,Pending
+INT-2026-000217-T08,INT-2026-000217,Python & Automation,Research and Analysis,4,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000218-T02,INT-2026-000218,GitHub & Open Source Development,Research and Analysis,1,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000218-T06,INT-2026-000218,GitHub & Open Source Development,Final Submission,3,2026-11-21,2026-11-23,,In Progress,Pending
+INT-2026-000220-T02,INT-2026-000220,Data Analytics & Visualization,Research and Analysis,1,2026-11-10,2026-11-12,,In Progress,Pending
+INT-2026-000220-T03,INT-2026-000220,Data Analytics & Visualization,Task Implementation,2,2026-11-14,2026-11-16,,Not Started,Pending
+INT-2026-000220-T04,INT-2026-000220,Data Analytics & Visualization,Progress Evaluation,2,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000220-T05,INT-2026-000220,Data Analytics & Visualization,Final Project Development,3,2026-11-21,2026-11-23,,In Progress,Pending
+INT-2026-000220-T07,INT-2026-000220,Data Analytics & Visualization,Project Planning,4,2026-11-28,2026-11-30,,Not Started,Pending
+INT-2026-000221-T01,INT-2026-000221,Cloud & DevOps Engineering,Project Planning,1,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000221-T02,INT-2026-000221,Cloud & DevOps Engineering,Research and Analysis,1,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000221-T05,INT-2026-000221,Cloud & DevOps Engineering,Final Project Development,3,2026-11-28,2026-11-30,,In Progress,Pending
+INT-2026-000221-T06,INT-2026-000221,Cloud & DevOps Engineering,Final Submission,3,2026-12-01,2026-12-03,,Not Started,Pending
+INT-2026-000224-T03,INT-2026-000224,Cyber Security,Task Implementation,2,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000224-T07,INT-2026-000224,Cyber Security,Project Planning,4,2026-12-01,2026-12-03,,In Progress,Pending
+INT-2026-000225-T01,INT-2026-000225,Flutter Development,Project Planning,1,2026-10-30,2026-11-01,,Not Started,Pending
+INT-2026-000225-T03,INT-2026-000225,Flutter Development,Task Implementation,2,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000225-T09,INT-2026-000225,Flutter Development,Task Implementation,5,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000226-T01,INT-2026-000226,UI/UX Design,Project Planning,1,2026-10-21,2026-10-23,,Not Started,Pending
+INT-2026-000226-T04,INT-2026-000226,UI/UX Design,Progress Evaluation,2,2026-10-31,2026-11-02,,In Progress,Pending
+INT-2026-000226-T05,INT-2026-000226,UI/UX Design,Final Project Development,3,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000226-T06,INT-2026-000226,UI/UX Design,Final Submission,3,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000226-T08,INT-2026-000226,UI/UX Design,Research and Analysis,4,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000227-T03,INT-2026-000227,Prompt Engineering,Task Implementation,2,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000227-T04,INT-2026-000227,Prompt Engineering,Progress Evaluation,2,2026-11-08,2026-11-10,,Not Started,Pending
+INT-2026-000227-T05,INT-2026-000227,Prompt Engineering,Final Project Development,3,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000228-T01,INT-2026-000228,Front End Development,Project Planning,1,2026-10-21,2026-10-23,,In Progress,Pending
+INT-2026-000228-T02,INT-2026-000228,Front End Development,Research and Analysis,1,2026-10-24,2026-10-26,,In Progress,Pending
+INT-2026-000228-T03,INT-2026-000228,Front End Development,Task Implementation,2,2026-10-28,2026-10-30,,Not Started,Pending
+INT-2026-000228-T06,INT-2026-000228,Front End Development,Final Submission,3,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000228-T07,INT-2026-000228,Front End Development,Project Planning,4,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000228-T08,INT-2026-000228,Front End Development,Research and Analysis,4,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000229-T02,INT-2026-000229,Web Development,Research and Analysis,1,2026-10-13,2026-10-15,,In Progress,Pending
+INT-2026-000229-T03,INT-2026-000229,Web Development,Task Implementation,2,2026-10-17,2026-10-19,,In Progress,Pending
+INT-2026-000230-T01,INT-2026-000230,Artificial Intelligence & Machine Learning,Project Planning,1,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000230-T04,INT-2026-000230,Artificial Intelligence & Machine Learning,Progress Evaluation,2,2026-11-30,2026-12-02,,Not Started,Pending
+INT-2026-000231-T05,INT-2026-000231,Backend Development with Supabase,Final Project Development,3,2026-11-28,2026-11-30,,Not Started,Pending
+INT-2026-000231-T06,INT-2026-000231,Backend Development with Supabase,Final Submission,3,2026-12-01,2026-12-03,,Not Started,Pending
+INT-2026-000232-T06,INT-2026-000232,Python & Automation,Final Submission,3,2026-12-02,2026-12-04,,In Progress,Pending
+INT-2026-000233-T04,INT-2026-000233,GitHub & Open Source Development,Progress Evaluation,2,2026-11-14,2026-11-16,,Not Started,Pending
+INT-2026-000233-T05,INT-2026-000233,GitHub & Open Source Development,Final Project Development,3,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000233-T06,INT-2026-000233,GitHub & Open Source Development,Final Submission,3,2026-11-21,2026-11-23,,Not Started,Pending
+INT-2026-000234-T08,INT-2026-000234,AI Workflow Automation,Research and Analysis,4,2026-10-25,2026-10-27,,In Progress,Pending
+INT-2026-000235-T01,INT-2026-000235,Data Analytics & Visualization,Project Planning,1,2026-11-19,2026-11-21,,Not Started,Pending
+INT-2026-000236-T03,INT-2026-000236,Cloud & DevOps Engineering,Task Implementation,2,2026-11-21,2026-11-23,,In Progress,Pending
+INT-2026-000236-T04,INT-2026-000236,Cloud & DevOps Engineering,Progress Evaluation,2,2026-11-24,2026-11-26,,Not Started,Pending
+INT-2026-000237-T04,INT-2026-000237,Software Testing & QA Automation,Progress Evaluation,2,2026-11-24,2026-11-26,,In Progress,Pending
+INT-2026-000238-T01,INT-2026-000238,AI Chatbot & RAG Development,Project Planning,1,2026-10-20,2026-10-22,,In Progress,Pending
+INT-2026-000239-T02,INT-2026-000239,Cyber Security,Research and Analysis,1,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000239-T03,INT-2026-000239,Cyber Security,Task Implementation,2,2026-11-15,2026-11-17,,Not Started,Pending
+INT-2026-000239-T04,INT-2026-000239,Cyber Security,Progress Evaluation,2,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000239-T06,INT-2026-000239,Cyber Security,Final Submission,3,2026-11-25,2026-11-27,,Not Started,Pending
+INT-2026-000239-T08,INT-2026-000239,Cyber Security,Research and Analysis,4,2026-12-02,2026-12-04,,In Progress,Pending
+INT-2026-000240-T03,INT-2026-000240,Flutter Development,Task Implementation,2,2026-10-25,2026-10-27,,Not Started,Pending
+INT-2026-000240-T04,INT-2026-000240,Flutter Development,Progress Evaluation,2,2026-10-28,2026-10-30,,Not Started,Pending
+INT-2026-000240-T05,INT-2026-000240,Flutter Development,Final Project Development,3,2026-11-01,2026-11-03,,Not Started,Pending
+INT-2026-000240-T06,INT-2026-000240,Flutter Development,Final Submission,3,2026-11-04,2026-11-06,,Not Started,Pending
+INT-2026-000241-T01,INT-2026-000241,UI/UX Design,Project Planning,1,2026-11-18,2026-11-20,,In Progress,Pending
+INT-2026-000241-T03,INT-2026-000241,UI/UX Design,Task Implementation,2,2026-11-25,2026-11-27,,Not Started,Pending
+INT-2026-000241-T05,INT-2026-000241,UI/UX Design,Final Project Development,3,2026-12-02,2026-12-04,,Not Started,Pending
+INT-2026-000242-T06,INT-2026-000242,Prompt Engineering,Final Submission,3,2026-10-23,2026-10-25,,In Progress,Pending
+INT-2026-000243-T03,INT-2026-000243,Front End Development,Task Implementation,2,2026-11-08,2026-11-10,,In Progress,Pending
+INT-2026-000243-T05,INT-2026-000243,Front End Development,Final Project Development,3,2026-11-15,2026-11-17,,In Progress,Pending
+INT-2026-000243-T10,INT-2026-000243,Front End Development,Progress Evaluation,5,2026-12-02,2026-12-04,,In Progress,Pending
+INT-2026-000244-T04,INT-2026-000244,Web Development,Progress Evaluation,2,2026-11-10,2026-11-12,,In Progress,Pending
+INT-2026-000244-T06,INT-2026-000244,Web Development,Final Submission,3,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000246-T04,INT-2026-000246,Backend Development with Supabase,Progress Evaluation,2,2026-11-16,2026-11-18,,In Progress,Pending
+INT-2026-000246-T07,INT-2026-000246,Backend Development with Supabase,Project Planning,4,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000248-T01,INT-2026-000248,GitHub & Open Source Development,Project Planning,1,2026-11-08,2026-11-10,,In Progress,Pending
+INT-2026-000248-T06,INT-2026-000248,GitHub & Open Source Development,Final Submission,3,2026-11-25,2026-11-27,,In Progress,Pending
+INT-2026-000249-T01,INT-2026-000249,AI Workflow Automation,Project Planning,1,2026-11-11,2026-11-13,,Not Started,Pending
+INT-2026-000249-T03,INT-2026-000249,AI Workflow Automation,Task Implementation,2,2026-11-18,2026-11-20,,Not Started,Pending
+INT-2026-000249-T04,INT-2026-000249,AI Workflow Automation,Progress Evaluation,2,2026-11-21,2026-11-23,,Not Started,Pending
+INT-2026-000250-T09,INT-2026-000250,Data Analytics & Visualization,Task Implementation,5,2026-11-26,2026-11-28,,In Progress,Pending
+INT-2026-000250-T11,INT-2026-000250,Data Analytics & Visualization,Final Project Development,6,2026-12-03,2026-12-05,,In Progress,Pending
+INT-2026-000252-T03,INT-2026-000252,Software Testing & QA Automation,Task Implementation,2,2026-11-09,2026-11-11,,Not Started,Pending
+INT-2026-000252-T05,INT-2026-000252,Software Testing & QA Automation,Final Project Development,3,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000253-T01,INT-2026-000253,AI Chatbot & RAG Development,Project Planning,1,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000253-T04,INT-2026-000253,AI Chatbot & RAG Development,Progress Evaluation,2,2026-11-08,2026-11-10,,In Progress,Pending
+INT-2026-000253-T05,INT-2026-000253,AI Chatbot & RAG Development,Final Project Development,3,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000253-T07,INT-2026-000253,AI Chatbot & RAG Development,Project Planning,4,2026-11-19,2026-11-21,,In Progress,Pending
+INT-2026-000253-T08,INT-2026-000253,AI Chatbot & RAG Development,Research and Analysis,4,2026-11-22,2026-11-24,,Not Started,Pending
+INT-2026-000254-T01,INT-2026-000254,Cyber Security,Project Planning,1,2026-10-26,2026-10-28,,In Progress,Pending
+INT-2026-000254-T03,INT-2026-000254,Cyber Security,Task Implementation,2,2026-11-02,2026-11-04,,Not Started,Pending
+INT-2026-000255-T04,INT-2026-000255,Flutter Development,Progress Evaluation,2,2026-11-05,2026-11-07,,Not Started,Pending
+INT-2026-000257-T02,INT-2026-000257,Prompt Engineering,Research and Analysis,1,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000257-T06,INT-2026-000257,Prompt Engineering,Final Submission,3,2026-11-12,2026-11-14,,Not Started,Pending
+INT-2026-000259-T02,INT-2026-000259,Web Development,Research and Analysis,1,2026-10-05,2026-10-07,,In Progress,Pending
+INT-2026-000261-T01,INT-2026-000261,Backend Development with Supabase,Project Planning,1,2026-10-21,2026-10-23,,In Progress,Pending
+INT-2026-000262-T02,INT-2026-000262,Python & Automation,Research and Analysis,1,2026-10-15,2026-10-17,,In Progress,Pending
+INT-2026-000262-T03,INT-2026-000262,Python & Automation,Task Implementation,2,2026-10-19,2026-10-21,,Not Started,Pending
+INT-2026-000262-T04,INT-2026-000262,Python & Automation,Progress Evaluation,2,2026-10-22,2026-10-24,,Not Started,Pending
+INT-2026-000262-T05,INT-2026-000262,Python & Automation,Final Project Development,3,2026-10-26,2026-10-28,,Not Started,Pending
+INT-2026-000262-T06,INT-2026-000262,Python & Automation,Final Submission,3,2026-10-29,2026-10-31,,Not Started,Pending
+INT-2026-000262-T07,INT-2026-000262,Python & Automation,Project Planning,4,2026-11-02,2026-11-04,,In Progress,Pending
+INT-2026-000263-T02,INT-2026-000263,GitHub & Open Source Development,Research and Analysis,1,2026-10-15,2026-10-17,,In Progress,Pending
+INT-2026-000263-T03,INT-2026-000263,GitHub & Open Source Development,Task Implementation,2,2026-10-19,2026-10-21,,In Progress,Pending
+INT-2026-000263-T06,INT-2026-000263,GitHub & Open Source Development,Final Submission,3,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000264-T01,INT-2026-000264,AI Workflow Automation,Project Planning,1,2026-11-13,2026-11-15,,Not Started,Pending
+INT-2026-000264-T02,INT-2026-000264,AI Workflow Automation,Research and Analysis,1,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000264-T04,INT-2026-000264,AI Workflow Automation,Progress Evaluation,2,2026-11-23,2026-11-25,,Not Started,Pending
+INT-2026-000264-T05,INT-2026-000264,AI Workflow Automation,Final Project Development,3,2026-11-27,2026-11-29,,Not Started,Pending
+INT-2026-000265-T01,INT-2026-000265,Data Analytics & Visualization,Project Planning,1,2026-11-20,2026-11-22,,Not Started,Pending
+INT-2026-000265-T02,INT-2026-000265,Data Analytics & Visualization,Research and Analysis,1,2026-11-23,2026-11-25,,In Progress,Pending
+INT-2026-000265-T03,INT-2026-000265,Data Analytics & Visualization,Task Implementation,2,2026-11-27,2026-11-29,,In Progress,Pending
+INT-2026-000268-T01,INT-2026-000268,AI Chatbot & RAG Development,Project Planning,1,2026-11-06,2026-11-08,,Not Started,Pending
+INT-2026-000268-T03,INT-2026-000268,AI Chatbot & RAG Development,Task Implementation,2,2026-11-13,2026-11-15,,In Progress,Pending
+INT-2026-000269-T01,INT-2026-000269,Cyber Security,Project Planning,1,2026-10-04,2026-10-06,,In Progress,Pending
+INT-2026-000269-T05,INT-2026-000269,Cyber Security,Final Project Development,3,2026-10-18,2026-10-20,,Not Started,Pending
+INT-2026-000269-T06,INT-2026-000269,Cyber Security,Final Submission,3,2026-10-21,2026-10-23,,Not Started,Pending
+INT-2026-000269-T07,INT-2026-000269,Cyber Security,Project Planning,4,2026-10-25,2026-10-27,,Not Started,Pending
+INT-2026-000270-T01,INT-2026-000270,Flutter Development,Project Planning,1,2026-11-17,2026-11-19,,In Progress,Pending
+INT-2026-000271-T03,INT-2026-000271,UI/UX Design,Task Implementation,2,2026-10-17,2026-10-19,,Not Started,Pending
+INT-2026-000271-T04,INT-2026-000271,UI/UX Design,Progress Evaluation,2,2026-10-20,2026-10-22,,In Progress,Pending
+INT-2026-000271-T05,INT-2026-000271,UI/UX Design,Final Project Development,3,2026-10-24,2026-10-26,,Not Started,Pending
+INT-2026-000271-T06,INT-2026-000271,UI/UX Design,Final Submission,3,2026-10-27,2026-10-29,,Not Started,Pending
+INT-2026-000271-T08,INT-2026-000271,UI/UX Design,Research and Analysis,4,2026-11-03,2026-11-05,,In Progress,Pending
+INT-2026-000271-T09,INT-2026-000271,UI/UX Design,Task Implementation,5,2026-11-07,2026-11-09,,Not Started,Pending
+INT-2026-000271-T10,INT-2026-000271,UI/UX Design,Progress Evaluation,5,2026-11-10,2026-11-12,,Not Started,Pending
+INT-2026-000271-T11,INT-2026-000271,UI/UX Design,Final Project Development,6,2026-11-14,2026-11-16,,In Progress,Pending
+INT-2026-000271-T12,INT-2026-000271,UI/UX Design,Final Submission,6,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000273-T02,INT-2026-000273,Front End Development,Research and Analysis,1,2026-10-12,2026-10-14,,In Progress,Pending
+INT-2026-000275-T04,INT-2026-000275,Artificial Intelligence & Machine Learning,Progress Evaluation,2,2026-10-17,2026-10-19,,In Progress,Pending
+INT-2026-000275-T05,INT-2026-000275,Artificial Intelligence & Machine Learning,Final Project Development,3,2026-10-21,2026-10-23,,Not Started,Pending
+INT-2026-000275-T06,INT-2026-000275,Artificial Intelligence & Machine Learning,Final Submission,3,2026-10-24,2026-10-26,,Not Started,Pending
+INT-2026-000276-T02,INT-2026-000276,Backend Development with Supabase,Research and Analysis,1,2026-10-20,2026-10-22,,In Progress,Pending
+INT-2026-000277-T01,INT-2026-000277,Python & Automation,Project Planning,1,2026-10-27,2026-10-29,,In Progress,Pending
+INT-2026-000277-T02,INT-2026-000277,Python & Automation,Research and Analysis,1,2026-10-30,2026-11-01,,Not Started,Pending
+INT-2026-000277-T04,INT-2026-000277,Python & Automation,Progress Evaluation,2,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000277-T07,INT-2026-000277,Python & Automation,Project Planning,4,2026-11-17,2026-11-19,,Not Started,Pending
+INT-2026-000277-T11,INT-2026-000277,Python & Automation,Final Project Development,6,2026-12-01,2026-12-03,,In Progress,Pending
+INT-2026-000278-T01,INT-2026-000278,GitHub & Open Source Development,Project Planning,1,2026-10-13,2026-10-15,,In Progress,Pending
+INT-2026-000278-T02,INT-2026-000278,GitHub & Open Source Development,Research and Analysis,1,2026-10-16,2026-10-18,,In Progress,Pending
+INT-2026-000278-T03,INT-2026-000278,GitHub & Open Source Development,Task Implementation,2,2026-10-20,2026-10-22,,Not Started,Pending
+INT-2026-000278-T04,INT-2026-000278,GitHub & Open Source Development,Progress Evaluation,2,2026-10-23,2026-10-25,,In Progress,Pending
+INT-2026-000278-T08,INT-2026-000278,GitHub & Open Source Development,Research and Analysis,4,2026-11-06,2026-11-08,,In Progress,Pending
+INT-2026-000279-T09,INT-2026-000279,AI Workflow Automation,Task Implementation,5,2026-11-04,2026-11-06,,In Progress,Pending
+INT-2026-000280-T02,INT-2026-000280,Data Analytics & Visualization,Research and Analysis,1,2026-10-31,2026-11-02,,In Progress,Pending
+INT-2026-000281-T01,INT-2026-000281,Cloud & DevOps Engineering,Project Planning,1,2026-10-20,2026-10-22,,Not Started,Pending
+INT-2026-000281-T07,INT-2026-000281,Cloud & DevOps Engineering,Project Planning,4,2026-11-10,2026-11-12,,In Progress,Pending
+INT-2026-000281-T10,INT-2026-000281,Cloud & DevOps Engineering,Progress Evaluation,5,2026-11-20,2026-11-22,,In Progress,Pending
+INT-2026-000281-T11,INT-2026-000281,Cloud & DevOps Engineering,Final Project Development,6,2026-11-24,2026-11-26,,In Progress,Pending
+INT-2026-000282-T04,INT-2026-000282,Software Testing & QA Automation,Progress Evaluation,2,2026-11-29,2026-12-01,,Not Started,Pending
+INT-2026-000283-T01,INT-2026-000283,AI Chatbot & RAG Development,Project Planning,1,2026-10-17,2026-10-19,,In Progress,Pending
+INT-2026-000283-T02,INT-2026-000283,AI Chatbot & RAG Development,Research and Analysis,1,2026-10-20,2026-10-22,,In Progress,Pending
+INT-2026-000284-T01,INT-2026-000284,Cyber Security,Project Planning,1,2026-10-25,2026-10-27,,In Progress,Pending
+INT-2026-000284-T02,INT-2026-000284,Cyber Security,Research and Analysis,1,2026-10-28,2026-10-30,,In Progress,Pending
+INT-2026-000284-T06,INT-2026-000284,Cyber Security,Final Submission,3,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000285-T04,INT-2026-000285,Flutter Development,Progress Evaluation,2,2026-11-22,2026-11-24,,In Progress,Pending
+INT-2026-000285-T07,INT-2026-000285,Flutter Development,Project Planning,4,2026-12-03,2026-12-05,,In Progress,Pending
+INT-2026-000286-T01,INT-2026-000286,UI/UX Design,Project Planning,1,2026-10-07,2026-10-09,,Not Started,Pending
+INT-2026-000286-T05,INT-2026-000286,UI/UX Design,Final Project Development,3,2026-10-21,2026-10-23,,In Progress,Pending
+INT-2026-000287-T01,INT-2026-000287,Prompt Engineering,Project Planning,1,2026-10-20,2026-10-22,,In Progress,Pending
+INT-2026-000287-T02,INT-2026-000287,Prompt Engineering,Research and Analysis,1,2026-10-23,2026-10-25,,Not Started,Pending
+INT-2026-000287-T03,INT-2026-000287,Prompt Engineering,Task Implementation,2,2026-10-27,2026-10-29,,In Progress,Pending
+INT-2026-000287-T04,INT-2026-000287,Prompt Engineering,Progress Evaluation,2,2026-10-30,2026-11-01,,In Progress,Pending
+INT-2026-000287-T06,INT-2026-000287,Prompt Engineering,Final Submission,3,2026-11-06,2026-11-08,,Not Started,Pending
+INT-2026-000289-T01,INT-2026-000289,Web Development,Project Planning,1,2026-10-11,2026-10-13,,In Progress,Pending
+INT-2026-000289-T02,INT-2026-000289,Web Development,Research and Analysis,1,2026-10-14,2026-10-16,,In Progress,Pending
+INT-2026-000289-T03,INT-2026-000289,Web Development,Task Implementation,2,2026-10-18,2026-10-20,,In Progress,Pending
+INT-2026-000289-T05,INT-2026-000289,Web Development,Final Project Development,3,2026-10-25,2026-10-27,,In Progress,Pending
+INT-2026-000290-T04,INT-2026-000290,Artificial Intelligence & Machine Learning,Progress Evaluation,2,2026-11-22,2026-11-24,,Not Started,Pending
+INT-2026-000290-T06,INT-2026-000290,Artificial Intelligence & Machine Learning,Final Submission,3,2026-11-29,2026-12-01,,Not Started,Pending
+INT-2026-000290-T07,INT-2026-000290,Artificial Intelligence & Machine Learning,Project Planning,4,2026-12-03,2026-12-05,,In Progress,Pending
+INT-2026-000291-T05,INT-2026-000291,Backend Development with Supabase,Final Project Development,3,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000292-T01,INT-2026-000292,Python & Automation,Project Planning,1,2026-10-21,2026-10-23,,In Progress,Pending
+INT-2026-000292-T03,INT-2026-000292,Python & Automation,Task Implementation,2,2026-10-28,2026-10-30,,In Progress,Pending
+INT-2026-000292-T04,INT-2026-000292,Python & Automation,Progress Evaluation,2,2026-10-31,2026-11-02,,In Progress,Pending
+INT-2026-000292-T06,INT-2026-000292,Python & Automation,Final Submission,3,2026-11-07,2026-11-09,,In Progress,Pending
+INT-2026-000293-T04,INT-2026-000293,GitHub & Open Source Development,Progress Evaluation,2,2026-10-26,2026-10-28,,In Progress,Pending
+INT-2026-000294-T02,INT-2026-000294,AI Workflow Automation,Research and Analysis,1,2026-10-30,2026-11-01,,In Progress,Pending
+INT-2026-000295-T01,INT-2026-000295,Data Analytics & Visualization,Project Planning,1,2026-10-30,2026-11-01,,Not Started,Pending
+INT-2026-000295-T02,INT-2026-000295,Data Analytics & Visualization,Research and Analysis,1,2026-11-02,2026-11-04,,Not Started,Pending
+INT-2026-000295-T04,INT-2026-000295,Data Analytics & Visualization,Progress Evaluation,2,2026-11-09,2026-11-11,,Not Started,Pending
+INT-2026-000295-T06,INT-2026-000295,Data Analytics & Visualization,Final Submission,3,2026-11-16,2026-11-18,,Not Started,Pending
+INT-2026-000296-T01,INT-2026-000296,Cloud & DevOps Engineering,Project Planning,1,2026-11-09,2026-11-11,,In Progress,Pending
+INT-2026-000297-T02,INT-2026-000297,Software Testing & QA Automation,Research and Analysis,1,2026-11-11,2026-11-13,,In Progress,Pending
+INT-2026-000299-T04,INT-2026-000299,Cyber Security,Progress Evaluation,2,2026-10-29,2026-10-31,,In Progress,Pending
+INT-2026-000299-T05,INT-2026-000299,Cyber Security,Final Project Development,3,2026-11-02,2026-11-04,,In Progress,Pending
+INT-2026-000300-T05,INT-2026-000300,Flutter Development,Final Project Development,3,2026-11-12,2026-11-14,,In Progress,Pending

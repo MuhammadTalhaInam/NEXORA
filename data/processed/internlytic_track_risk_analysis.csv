@@ -1,0 +1,16 @@
+track,High Risk,Medium Risk,Low Risk,Total Interns,High Risk %,Medium Risk %,Low Risk %
+UI/UX Design,6,8,6,20,30.0,40.0,30.0
+Cloud & DevOps Engineering,5,8,7,20,25.0,40.0,35.0
+AI Chatbot & RAG Development,5,9,6,20,25.0,45.0,30.0
+Front End Development,4,9,7,20,20.0,45.0,35.0
+Software Testing & QA Automation,4,10,6,20,20.0,50.0,30.0
+Data Analytics & Visualization,3,11,6,20,15.0,55.0,30.0
+Artificial Intelligence & Machine Learning,3,9,8,20,15.0,45.0,40.0
+Python & Automation,3,12,5,20,15.0,60.0,25.0
+GitHub & Open Source Development,2,8,10,20,10.0,40.0,50.0
+AI Workflow Automation,2,12,6,20,10.0,60.0,30.0
+Cyber Security,2,17,1,20,10.0,85.0,5.0
+Web Development,2,7,11,20,10.0,35.0,55.0
+Prompt Engineering,2,10,8,20,10.0,50.0,40.0
+Flutter Development,1,14,5,20,5.0,70.0,25.0
+Backend Development with Supabase,0,10,10,20,0.0,50.0,50.0

@@ -1,0 +1,16 @@
+track,total_interns,average_progress,average_performance,average_on_time_rate,total_tasks,completed_tasks,pending_tasks,task_completion_rate,on_time_submissions,completed_submissions,on_time_submission_rate
+GitHub & Open Source Development,20,75.21,79.15,88.34,144,108,36,75.0,95,108,87.96
+Web Development,20,76.87,77.68,79.55,152,117,35,76.97,94,117,80.34
+Prompt Engineering,20,70.62,75.24,86.01,166,116,50,69.88,99,116,85.34
+Backend Development with Supabase,20,73.96,74.59,76.07,156,112,44,71.79,86,112,76.79
+Artificial Intelligence & Machine Learning,20,70.0,74.36,84.52,160,113,47,70.62,94,113,83.19
+AI Workflow Automation,20,69.38,72.5,79.78,182,126,56,69.23,102,126,80.95
+Flutter Development,20,64.17,70.75,86.13,158,101,57,63.92,86,101,85.15
+Front End Development,20,66.04,70.65,81.4,170,113,57,66.47,90,113,79.65
+Python & Automation,20,66.87,70.18,77.89,170,114,56,67.06,88,114,77.19
+AI Chatbot & RAG Development,20,63.33,69.34,83.36,174,108,66,62.07,89,108,82.41
+Data Analytics & Visualization,20,66.25,68.24,72.9,156,105,51,67.31,81,105,77.14
+Software Testing & QA Automation,20,65.62,68.12,73.93,172,111,61,64.53,85,111,76.58
+Cyber Security,20,57.08,65.52,85.19,162,92,70,56.79,78,92,84.78
+Cloud & DevOps Engineering,20,59.58,64.41,75.67,168,98,70,58.33,79,98,80.61
+UI/UX Design,20,57.71,64.32,79.73,162,90,72,55.56,73,90,81.11

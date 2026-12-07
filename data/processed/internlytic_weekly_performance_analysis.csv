@@ -1,0 +1,7 @@
+week_number,total_tasks,completed_tasks,in_progress_tasks,not_started_tasks,on_time_submissions,late_submissions,pending_submissions,completion_rate,on_time_rate,pending_rate
+1,600,428,104,68,341,87,172,71.33,79.67,28.67
+2,600,442,82,76,354,88,158,73.67,80.09,26.33
+3,600,397,100,103,342,55,203,66.17,86.15,33.83
+4,400,255,60,85,197,58,145,63.75,77.25,36.25
+5,126,58,17,51,46,12,68,46.03,79.31,53.97
+6,126,44,13,69,39,5,82,34.92,88.64,65.08

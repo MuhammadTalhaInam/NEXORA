@@ -1,0 +1,301 @@
+intern_id,intern_name,track,joining_date,internship_duration,duration_weeks,internship_end_date,internship_mode,assigned_tasks,completed_tasks,progress_percentage,on_time_rate,performance_score,internship_status,performance_category
+INT-2026-000001,Intern_001,UI/UX Design,2026-10-29,4 Weeks,4,2026-11-26,Online-Remote,8,3,37.5,66.67,46.25,Ended - Incomplete,Needs Improvement
+INT-2026-000002,Intern_002,Prompt Engineering,2026-10-22,4 Weeks,4,2026-11-19,Online-Remote,8,5,62.5,100.0,73.75,Ended - Incomplete,Good
+INT-2026-000003,Intern_003,Front End Development,2026-10-09,6 Weeks,6,2026-11-20,Online-Remote,12,6,50.0,66.67,55.0,Ended - Incomplete,Average
+INT-2026-000004,Intern_004,Web Development,2026-11-14,6 Weeks,6,2026-12-26,Online-Remote,12,5,41.67,80.0,53.17,In Progress,Average
+INT-2026-000005,Intern_005,Artificial Intelligence & Machine Learning,2026-11-08,3 Weeks,3,2026-11-29,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000006,Intern_006,Backend Development with Supabase,2026-10-05,6 Weeks,6,2026-11-16,Online-Remote,12,9,75.0,66.67,72.5,Ended - Incomplete,Good
+INT-2026-000007,Intern_007,Python & Automation,2026-11-02,4 Weeks,4,2026-11-30,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000008,Intern_008,GitHub & Open Source Development,2026-11-06,4 Weeks,4,2026-12-04,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000009,Intern_009,AI Workflow Automation,2026-11-17,4 Weeks,4,2026-12-15,Online-Remote,8,4,50.0,100.0,65.0,In Progress,Average
+INT-2026-000010,Intern_010,Data Analytics & Visualization,2026-10-28,3 Weeks,3,2026-11-18,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000011,Intern_011,Cloud & DevOps Engineering,2026-11-10,3 Weeks,3,2026-12-01,Online-Remote,6,1,16.67,100.0,41.67,Ended - Incomplete,Needs Improvement
+INT-2026-000012,Intern_012,Software Testing & QA Automation,2026-11-04,4 Weeks,4,2026-12-02,Online-Remote,8,3,37.5,100.0,56.25,Ended - Incomplete,Average
+INT-2026-000013,Intern_013,AI Chatbot & RAG Development,2026-11-17,4 Weeks,4,2026-12-15,Online-Remote,8,2,25.0,50.0,32.5,In Progress,Needs Improvement
+INT-2026-000014,Intern_014,Cyber Security,2026-11-02,4 Weeks,4,2026-11-30,Online-Remote,8,4,50.0,50.0,50.0,Ended - Incomplete,Average
+INT-2026-000015,Intern_015,Flutter Development,2026-10-21,3 Weeks,3,2026-11-11,Online-Remote,6,2,33.33,100.0,53.33,Ended - Incomplete,Average
+INT-2026-000016,Intern_016,UI/UX Design,2026-10-27,4 Weeks,4,2026-11-24,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000017,Intern_017,Prompt Engineering,2026-10-28,4 Weeks,4,2026-11-25,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000018,Intern_018,Front End Development,2026-11-14,3 Weeks,3,2026-12-05,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000019,Intern_019,Web Development,2026-10-01,4 Weeks,4,2026-10-29,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000020,Intern_020,Artificial Intelligence & Machine Learning,2026-10-12,4 Weeks,4,2026-11-09,Online-Remote,8,3,37.5,100.0,56.25,Ended - Incomplete,Average
+INT-2026-000021,Intern_021,Backend Development with Supabase,2026-10-04,4 Weeks,4,2026-11-01,Online-Remote,8,4,50.0,50.0,50.0,Ended - Incomplete,Average
+INT-2026-000022,Intern_022,Python & Automation,2026-10-31,3 Weeks,3,2026-11-21,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000023,Intern_023,GitHub & Open Source Development,2026-10-25,3 Weeks,3,2026-11-15,Online-Remote,6,6,100.0,83.33,95.0,Completed,Excellent
+INT-2026-000024,Intern_024,AI Workflow Automation,2026-10-20,4 Weeks,4,2026-11-17,Online-Remote,8,8,100.0,62.5,88.75,Completed,Excellent
+INT-2026-000025,Intern_025,Data Analytics & Visualization,2026-10-31,3 Weeks,3,2026-11-21,Online-Remote,6,0,0.0,0.0,0.0,Ended - Incomplete,Needs Improvement
+INT-2026-000026,Intern_026,Cloud & DevOps Engineering,2026-11-07,6 Weeks,6,2026-12-19,Online-Remote,12,4,33.33,75.0,45.83,In Progress,Needs Improvement
+INT-2026-000027,Intern_027,Software Testing & QA Automation,2026-11-08,4 Weeks,4,2026-12-06,Online-Remote,8,4,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000028,Intern_028,AI Chatbot & RAG Development,2026-11-13,6 Weeks,6,2026-12-25,Online-Remote,12,6,50.0,83.33,60.0,In Progress,Average
+INT-2026-000029,Intern_029,Cyber Security,2026-10-28,4 Weeks,4,2026-11-25,Online-Remote,8,4,50.0,75.0,57.5,Ended - Incomplete,Average
+INT-2026-000030,Intern_030,Flutter Development,2026-11-20,6 Weeks,6,2027-01-01,Online-Remote,12,4,33.33,100.0,53.33,In Progress,Average
+INT-2026-000031,Intern_031,UI/UX Design,2026-10-27,4 Weeks,4,2026-11-24,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000032,Intern_032,Prompt Engineering,2026-10-01,3 Weeks,3,2026-10-22,Online-Remote,6,5,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000033,Intern_033,Front End Development,2026-10-14,6 Weeks,6,2026-11-25,Online-Remote,12,10,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000034,Intern_034,Web Development,2026-10-16,4 Weeks,4,2026-11-13,Online-Remote,8,7,87.5,71.43,82.68,Ended - Incomplete,Good
+INT-2026-000035,Intern_035,Artificial Intelligence & Machine Learning,2026-11-16,3 Weeks,3,2026-12-07,Online-Remote,6,6,100.0,66.67,90.0,In Progress,Excellent
+INT-2026-000036,Intern_036,Backend Development with Supabase,2026-11-16,4 Weeks,4,2026-12-14,Online-Remote,8,6,75.0,83.33,77.5,In Progress,Good
+INT-2026-000037,Intern_037,Python & Automation,2026-11-14,6 Weeks,6,2026-12-26,Online-Remote,12,6,50.0,83.33,60.0,In Progress,Average
+INT-2026-000038,Intern_038,GitHub & Open Source Development,2026-10-30,3 Weeks,3,2026-11-20,Online-Remote,6,2,33.33,100.0,53.33,Ended - Incomplete,Average
+INT-2026-000039,Intern_039,AI Workflow Automation,2026-11-07,3 Weeks,3,2026-11-28,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000040,Intern_040,Data Analytics & Visualization,2026-10-11,4 Weeks,4,2026-11-08,Online-Remote,8,8,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000041,Intern_041,Cloud & DevOps Engineering,2026-11-04,3 Weeks,3,2026-11-25,Online-Remote,6,1,16.67,100.0,41.67,Ended - Incomplete,Needs Improvement
+INT-2026-000042,Intern_042,Software Testing & QA Automation,2026-10-19,3 Weeks,3,2026-11-09,Online-Remote,6,6,100.0,83.33,95.0,Completed,Excellent
+INT-2026-000043,Intern_043,AI Chatbot & RAG Development,2026-10-06,4 Weeks,4,2026-11-03,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000044,Intern_044,Cyber Security,2026-10-05,6 Weeks,6,2026-11-16,Online-Remote,12,9,75.0,88.89,79.17,Ended - Incomplete,Good
+INT-2026-000045,Intern_045,Flutter Development,2026-11-20,3 Weeks,3,2026-12-11,Online-Remote,6,2,33.33,100.0,53.33,In Progress,Average
+INT-2026-000046,Intern_046,UI/UX Design,2026-11-20,6 Weeks,6,2027-01-01,Online-Remote,12,3,25.0,100.0,47.5,In Progress,Needs Improvement
+INT-2026-000047,Intern_047,Prompt Engineering,2026-10-27,4 Weeks,4,2026-11-24,Online-Remote,8,7,87.5,71.43,82.68,Ended - Incomplete,Good
+INT-2026-000048,Intern_048,Front End Development,2026-10-01,4 Weeks,4,2026-10-29,Online-Remote,8,7,87.5,100.0,91.25,Ended - Incomplete,Excellent
+INT-2026-000049,Intern_049,Web Development,2026-10-10,4 Weeks,4,2026-11-07,Online-Remote,8,8,100.0,62.5,88.75,Completed,Excellent
+INT-2026-000050,Intern_050,Artificial Intelligence & Machine Learning,2026-10-14,3 Weeks,3,2026-11-04,Online-Remote,6,3,50.0,33.33,45.0,Ended - Incomplete,Needs Improvement
+INT-2026-000051,Intern_051,Backend Development with Supabase,2026-10-02,4 Weeks,4,2026-10-30,Online-Remote,8,6,75.0,50.0,67.5,Ended - Incomplete,Average
+INT-2026-000052,Intern_052,Python & Automation,2026-10-22,3 Weeks,3,2026-11-12,Online-Remote,6,5,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000053,Intern_053,GitHub & Open Source Development,2026-10-31,3 Weeks,3,2026-11-21,Online-Remote,6,6,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000054,Intern_054,AI Workflow Automation,2026-11-18,4 Weeks,4,2026-12-16,Online-Remote,8,4,50.0,50.0,50.0,In Progress,Average
+INT-2026-000055,Intern_055,Data Analytics & Visualization,2026-10-09,3 Weeks,3,2026-10-30,Online-Remote,6,6,100.0,83.33,95.0,Completed,Excellent
+INT-2026-000056,Intern_056,Cloud & DevOps Engineering,2026-11-18,6 Weeks,6,2026-12-30,Online-Remote,12,1,8.33,0.0,5.83,In Progress,Needs Improvement
+INT-2026-000057,Intern_057,Software Testing & QA Automation,2026-11-10,4 Weeks,4,2026-12-08,Online-Remote,8,6,75.0,83.33,77.5,In Progress,Good
+INT-2026-000058,Intern_058,AI Chatbot & RAG Development,2026-10-31,3 Weeks,3,2026-11-21,Online-Remote,6,3,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000059,Intern_059,Cyber Security,2026-11-14,4 Weeks,4,2026-12-12,Online-Remote,8,3,37.5,100.0,56.25,In Progress,Average
+INT-2026-000060,Intern_060,Flutter Development,2026-11-13,3 Weeks,3,2026-12-04,Online-Remote,6,3,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000061,Intern_061,UI/UX Design,2026-10-25,3 Weeks,3,2026-11-15,Online-Remote,6,3,50.0,66.67,55.0,Ended - Incomplete,Average
+INT-2026-000062,Intern_062,Prompt Engineering,2026-10-11,6 Weeks,6,2026-11-22,Online-Remote,12,10,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000063,Intern_063,Front End Development,2026-10-11,6 Weeks,6,2026-11-22,Online-Remote,12,10,83.33,50.0,73.33,Ended - Incomplete,Good
+INT-2026-000064,Intern_064,Web Development,2026-11-17,3 Weeks,3,2026-12-08,Online-Remote,6,3,50.0,100.0,65.0,In Progress,Average
+INT-2026-000065,Intern_065,Artificial Intelligence & Machine Learning,2026-11-12,3 Weeks,3,2026-12-03,Online-Remote,6,2,33.33,100.0,53.33,Ended - Incomplete,Average
+INT-2026-000066,Intern_066,Backend Development with Supabase,2026-10-24,3 Weeks,3,2026-11-14,Online-Remote,6,5,83.33,60.0,76.33,Ended - Incomplete,Good
+INT-2026-000067,Intern_067,Python & Automation,2026-10-01,4 Weeks,4,2026-10-29,Online-Remote,8,3,37.5,33.33,36.25,Ended - Incomplete,Needs Improvement
+INT-2026-000068,Intern_068,GitHub & Open Source Development,2026-10-26,4 Weeks,4,2026-11-23,Online-Remote,8,4,50.0,25.0,42.5,Ended - Incomplete,Needs Improvement
+INT-2026-000069,Intern_069,AI Workflow Automation,2026-10-20,4 Weeks,4,2026-11-17,Online-Remote,8,6,75.0,66.67,72.5,Ended - Incomplete,Good
+INT-2026-000070,Intern_070,Data Analytics & Visualization,2026-10-03,6 Weeks,6,2026-11-14,Online-Remote,12,10,83.33,90.0,85.33,Ended - Incomplete,Excellent
+INT-2026-000071,Intern_071,Cloud & DevOps Engineering,2026-11-10,4 Weeks,4,2026-12-08,Online-Remote,8,6,75.0,83.33,77.5,In Progress,Good
+INT-2026-000072,Intern_072,Software Testing & QA Automation,2026-11-13,3 Weeks,3,2026-12-04,Online-Remote,6,2,33.33,0.0,23.33,Ended - Incomplete,Needs Improvement
+INT-2026-000073,Intern_073,AI Chatbot & RAG Development,2026-11-16,6 Weeks,6,2026-12-28,Online-Remote,12,6,50.0,66.67,55.0,In Progress,Average
+INT-2026-000074,Intern_074,Cyber Security,2026-11-01,3 Weeks,3,2026-11-22,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000075,Intern_075,Flutter Development,2026-10-24,4 Weeks,4,2026-11-21,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000076,Intern_076,UI/UX Design,2026-10-26,3 Weeks,3,2026-11-16,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000077,Intern_077,Prompt Engineering,2026-10-28,4 Weeks,4,2026-11-25,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000078,Intern_078,Front End Development,2026-11-16,4 Weeks,4,2026-12-14,Online-Remote,8,4,50.0,75.0,57.5,In Progress,Average
+INT-2026-000079,Intern_079,Web Development,2026-10-05,3 Weeks,3,2026-10-26,Online-Remote,6,2,33.33,50.0,38.33,Ended - Incomplete,Needs Improvement
+INT-2026-000080,Intern_080,Artificial Intelligence & Machine Learning,2026-11-12,3 Weeks,3,2026-12-03,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000081,Intern_081,Backend Development with Supabase,2026-10-01,3 Weeks,3,2026-10-22,Online-Remote,6,4,66.67,25.0,54.17,Ended - Incomplete,Average
+INT-2026-000082,Intern_082,Python & Automation,2026-10-05,4 Weeks,4,2026-11-02,Online-Remote,8,5,62.5,60.0,61.75,Ended - Incomplete,Average
+INT-2026-000083,Intern_083,GitHub & Open Source Development,2026-10-11,4 Weeks,4,2026-11-08,Online-Remote,8,7,87.5,100.0,91.25,Ended - Incomplete,Excellent
+INT-2026-000084,Intern_084,AI Workflow Automation,2026-10-29,4 Weeks,4,2026-11-26,Online-Remote,8,3,37.5,100.0,56.25,Ended - Incomplete,Average
+INT-2026-000085,Intern_085,Data Analytics & Visualization,2026-10-15,3 Weeks,3,2026-11-05,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000086,Intern_086,Cloud & DevOps Engineering,2026-11-18,4 Weeks,4,2026-12-16,Online-Remote,8,6,75.0,100.0,82.5,In Progress,Good
+INT-2026-000087,Intern_087,Software Testing & QA Automation,2026-10-21,4 Weeks,4,2026-11-18,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000088,Intern_088,AI Chatbot & RAG Development,2026-10-17,3 Weeks,3,2026-11-07,Online-Remote,6,3,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000089,Intern_089,Cyber Security,2026-11-08,4 Weeks,4,2026-12-06,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000090,Intern_090,Flutter Development,2026-11-01,3 Weeks,3,2026-11-22,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000091,Intern_091,UI/UX Design,2026-11-05,4 Weeks,4,2026-12-03,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000092,Intern_092,Prompt Engineering,2026-11-05,3 Weeks,3,2026-11-26,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000093,Intern_093,Front End Development,2026-11-06,6 Weeks,6,2026-12-18,Online-Remote,12,6,50.0,83.33,60.0,In Progress,Average
+INT-2026-000094,Intern_094,Web Development,2026-11-02,3 Weeks,3,2026-11-23,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000095,Intern_095,Artificial Intelligence & Machine Learning,2026-10-29,6 Weeks,6,2026-12-10,Online-Remote,12,7,58.33,100.0,70.83,In Progress,Good
+INT-2026-000096,Intern_096,Backend Development with Supabase,2026-10-29,4 Weeks,4,2026-11-26,Online-Remote,8,7,87.5,100.0,91.25,Ended - Incomplete,Excellent
+INT-2026-000097,Intern_097,Python & Automation,2026-10-13,4 Weeks,4,2026-11-10,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000098,Intern_098,GitHub & Open Source Development,2026-11-11,4 Weeks,4,2026-12-09,Online-Remote,8,7,87.5,100.0,91.25,In Progress,Excellent
+INT-2026-000099,Intern_099,AI Workflow Automation,2026-10-08,4 Weeks,4,2026-11-05,Online-Remote,8,4,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000100,Intern_100,Data Analytics & Visualization,2026-11-01,4 Weeks,4,2026-11-29,Online-Remote,8,6,75.0,66.67,72.5,Ended - Incomplete,Good
+INT-2026-000101,Intern_101,Cloud & DevOps Engineering,2026-11-01,4 Weeks,4,2026-11-29,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000102,Intern_102,Software Testing & QA Automation,2026-11-18,6 Weeks,6,2026-12-30,Online-Remote,12,4,33.33,75.0,45.83,In Progress,Needs Improvement
+INT-2026-000103,Intern_103,AI Chatbot & RAG Development,2026-10-29,3 Weeks,3,2026-11-19,Online-Remote,6,5,83.33,60.0,76.33,Ended - Incomplete,Good
+INT-2026-000104,Intern_104,Cyber Security,2026-10-08,4 Weeks,4,2026-11-05,Online-Remote,8,5,62.5,100.0,73.75,Ended - Incomplete,Good
+INT-2026-000105,Intern_105,Flutter Development,2026-10-12,6 Weeks,6,2026-11-23,Online-Remote,12,11,91.67,81.82,88.71,Ended - Incomplete,Excellent
+INT-2026-000106,Intern_106,UI/UX Design,2026-10-19,3 Weeks,3,2026-11-09,Online-Remote,6,3,50.0,66.67,55.0,Ended - Incomplete,Average
+INT-2026-000107,Intern_107,Prompt Engineering,2026-11-18,3 Weeks,3,2026-12-09,Online-Remote,6,5,83.33,80.0,82.33,In Progress,Good
+INT-2026-000108,Intern_108,Front End Development,2026-11-12,3 Weeks,3,2026-12-03,Online-Remote,6,2,33.33,50.0,38.33,Ended - Incomplete,Needs Improvement
+INT-2026-000109,Intern_109,Web Development,2026-11-18,3 Weeks,3,2026-12-09,Online-Remote,6,3,50.0,100.0,65.0,In Progress,Average
+INT-2026-000110,Intern_110,Artificial Intelligence & Machine Learning,2026-10-25,6 Weeks,6,2026-12-06,Online-Remote,12,12,100.0,66.67,90.0,Completed,Excellent
+INT-2026-000111,Intern_111,Backend Development with Supabase,2026-10-26,4 Weeks,4,2026-11-23,Online-Remote,8,5,62.5,100.0,73.75,Ended - Incomplete,Good
+INT-2026-000112,Intern_112,Python & Automation,2026-10-17,4 Weeks,4,2026-11-14,Online-Remote,8,6,75.0,50.0,67.5,Ended - Incomplete,Average
+INT-2026-000113,Intern_113,GitHub & Open Source Development,2026-10-04,3 Weeks,3,2026-10-25,Online-Remote,6,6,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000114,Intern_114,AI Workflow Automation,2026-10-25,4 Weeks,4,2026-11-22,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000115,Intern_115,Data Analytics & Visualization,2026-11-07,3 Weeks,3,2026-11-28,Online-Remote,6,4,66.67,50.0,61.67,Ended - Incomplete,Average
+INT-2026-000116,Intern_116,Cloud & DevOps Engineering,2026-10-21,4 Weeks,4,2026-11-18,Online-Remote,8,7,87.5,57.14,78.39,Ended - Incomplete,Good
+INT-2026-000117,Intern_117,Software Testing & QA Automation,2026-11-03,4 Weeks,4,2026-12-01,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000118,Intern_118,AI Chatbot & RAG Development,2026-11-09,4 Weeks,4,2026-12-07,Online-Remote,8,4,50.0,100.0,65.0,In Progress,Average
+INT-2026-000119,Intern_119,Cyber Security,2026-11-04,6 Weeks,6,2026-12-16,Online-Remote,12,5,41.67,80.0,53.17,In Progress,Average
+INT-2026-000120,Intern_120,Flutter Development,2026-11-20,3 Weeks,3,2026-12-11,Online-Remote,6,4,66.67,75.0,69.17,In Progress,Average
+INT-2026-000121,Intern_121,UI/UX Design,2026-11-02,3 Weeks,3,2026-11-23,Online-Remote,6,5,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000122,Intern_122,Prompt Engineering,2026-10-30,6 Weeks,6,2026-12-11,Online-Remote,12,8,66.67,75.0,69.17,In Progress,Average
+INT-2026-000123,Intern_123,Front End Development,2026-10-29,4 Weeks,4,2026-11-26,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000124,Intern_124,Web Development,2026-11-11,3 Weeks,3,2026-12-02,Online-Remote,6,6,100.0,66.67,90.0,Completed,Excellent
+INT-2026-000125,Intern_125,Artificial Intelligence & Machine Learning,2026-10-09,6 Weeks,6,2026-11-20,Online-Remote,12,11,91.67,63.64,83.26,Ended - Incomplete,Good
+INT-2026-000126,Intern_126,Backend Development with Supabase,2026-11-06,4 Weeks,4,2026-12-04,Online-Remote,8,4,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000127,Intern_127,Python & Automation,2026-10-20,6 Weeks,6,2026-12-01,Online-Remote,12,10,83.33,90.0,85.33,Ended - Incomplete,Excellent
+INT-2026-000128,Intern_128,GitHub & Open Source Development,2026-11-09,4 Weeks,4,2026-12-07,Online-Remote,8,7,87.5,85.71,86.96,In Progress,Excellent
+INT-2026-000129,Intern_129,AI Workflow Automation,2026-10-05,4 Weeks,4,2026-11-02,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000130,Intern_130,Data Analytics & Visualization,2026-10-15,6 Weeks,6,2026-11-26,Online-Remote,12,9,75.0,66.67,72.5,Ended - Incomplete,Good
+INT-2026-000131,Intern_131,Cloud & DevOps Engineering,2026-11-20,4 Weeks,4,2026-12-18,Online-Remote,8,1,12.5,0.0,8.75,In Progress,Needs Improvement
+INT-2026-000132,Intern_132,Software Testing & QA Automation,2026-10-22,4 Weeks,4,2026-11-19,Online-Remote,8,6,75.0,66.67,72.5,Ended - Incomplete,Good
+INT-2026-000133,Intern_133,AI Chatbot & RAG Development,2026-10-19,3 Weeks,3,2026-11-09,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000134,Intern_134,Cyber Security,2026-11-20,4 Weeks,4,2026-12-18,Online-Remote,8,5,62.5,60.0,61.75,In Progress,Average
+INT-2026-000135,Intern_135,Flutter Development,2026-11-19,4 Weeks,4,2026-12-17,Online-Remote,8,5,62.5,60.0,61.75,In Progress,Average
+INT-2026-000136,Intern_136,UI/UX Design,2026-10-30,3 Weeks,3,2026-11-20,Online-Remote,6,1,16.67,100.0,41.67,Ended - Incomplete,Needs Improvement
+INT-2026-000137,Intern_137,Prompt Engineering,2026-11-04,6 Weeks,6,2026-12-16,Online-Remote,12,9,75.0,100.0,82.5,In Progress,Good
+INT-2026-000138,Intern_138,Front End Development,2026-10-23,4 Weeks,4,2026-11-20,Online-Remote,8,8,100.0,50.0,85.0,Completed,Excellent
+INT-2026-000139,Intern_139,Web Development,2026-10-22,6 Weeks,6,2026-12-03,Online-Remote,12,10,83.33,70.0,79.33,Ended - Incomplete,Good
+INT-2026-000140,Intern_140,Artificial Intelligence & Machine Learning,2026-10-19,6 Weeks,6,2026-11-30,Online-Remote,12,11,91.67,90.91,91.44,Ended - Incomplete,Excellent
+INT-2026-000141,Intern_141,Backend Development with Supabase,2026-11-06,3 Weeks,3,2026-11-27,Online-Remote,6,5,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000142,Intern_142,Python & Automation,2026-10-01,4 Weeks,4,2026-10-29,Online-Remote,8,8,100.0,62.5,88.75,Completed,Excellent
+INT-2026-000143,Intern_143,GitHub & Open Source Development,2026-10-20,4 Weeks,4,2026-11-17,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000144,Intern_144,AI Workflow Automation,2026-11-01,4 Weeks,4,2026-11-29,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000145,Intern_145,Data Analytics & Visualization,2026-10-26,3 Weeks,3,2026-11-16,Online-Remote,6,6,100.0,66.67,90.0,Completed,Excellent
+INT-2026-000146,Intern_146,Cloud & DevOps Engineering,2026-11-10,3 Weeks,3,2026-12-01,Online-Remote,6,4,66.67,50.0,61.67,Ended - Incomplete,Average
+INT-2026-000147,Intern_147,Software Testing & QA Automation,2026-10-30,3 Weeks,3,2026-11-20,Online-Remote,6,5,83.33,60.0,76.33,Ended - Incomplete,Good
+INT-2026-000148,Intern_148,AI Chatbot & RAG Development,2026-10-23,6 Weeks,6,2026-12-04,Online-Remote,12,5,41.67,100.0,59.17,Ended - Incomplete,Average
+INT-2026-000149,Intern_149,Cyber Security,2026-11-05,6 Weeks,6,2026-12-17,Online-Remote,12,6,50.0,66.67,55.0,In Progress,Average
+INT-2026-000150,Intern_150,Flutter Development,2026-10-30,3 Weeks,3,2026-11-20,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000151,Intern_151,UI/UX Design,2026-10-11,4 Weeks,4,2026-11-08,Online-Remote,8,5,62.5,60.0,61.75,Ended - Incomplete,Average
+INT-2026-000152,Intern_152,Prompt Engineering,2026-10-04,4 Weeks,4,2026-11-01,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000153,Intern_153,Front End Development,2026-11-18,4 Weeks,4,2026-12-16,Online-Remote,8,5,62.5,100.0,73.75,In Progress,Good
+INT-2026-000154,Intern_154,Web Development,2026-10-04,3 Weeks,3,2026-10-25,Online-Remote,6,6,100.0,83.33,95.0,Completed,Excellent
+INT-2026-000155,Intern_155,Artificial Intelligence & Machine Learning,2026-10-21,4 Weeks,4,2026-11-18,Online-Remote,8,5,62.5,100.0,73.75,Ended - Incomplete,Good
+INT-2026-000156,Intern_156,Backend Development with Supabase,2026-10-17,3 Weeks,3,2026-11-07,Online-Remote,6,6,100.0,50.0,85.0,Completed,Excellent
+INT-2026-000157,Intern_157,Python & Automation,2026-10-01,4 Weeks,4,2026-10-29,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000158,Intern_158,GitHub & Open Source Development,2026-11-17,3 Weeks,3,2026-12-08,Online-Remote,6,5,83.33,80.0,82.33,In Progress,Good
+INT-2026-000159,Intern_159,AI Workflow Automation,2026-10-18,6 Weeks,6,2026-11-29,Online-Remote,12,8,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000160,Intern_160,Data Analytics & Visualization,2026-10-10,4 Weeks,4,2026-11-07,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000161,Intern_161,Cloud & DevOps Engineering,2026-10-29,3 Weeks,3,2026-11-19,Online-Remote,6,6,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000162,Intern_162,Software Testing & QA Automation,2026-10-19,3 Weeks,3,2026-11-09,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000163,Intern_163,AI Chatbot & RAG Development,2026-10-10,6 Weeks,6,2026-11-21,Online-Remote,12,7,58.33,85.71,66.54,Ended - Incomplete,Average
+INT-2026-000164,Intern_164,Cyber Security,2026-11-16,4 Weeks,4,2026-12-14,Online-Remote,8,4,50.0,75.0,57.5,In Progress,Average
+INT-2026-000165,Intern_165,Flutter Development,2026-11-05,4 Weeks,4,2026-12-03,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000166,Intern_166,UI/UX Design,2026-11-06,4 Weeks,4,2026-12-04,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000167,Intern_167,Prompt Engineering,2026-10-03,4 Weeks,4,2026-10-31,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000168,Intern_168,Front End Development,2026-10-09,3 Weeks,3,2026-10-30,Online-Remote,6,1,16.67,100.0,41.67,Ended - Incomplete,Needs Improvement
+INT-2026-000169,Intern_169,Web Development,2026-10-22,4 Weeks,4,2026-11-19,Online-Remote,8,8,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000170,Intern_170,Artificial Intelligence & Machine Learning,2026-11-16,3 Weeks,3,2026-12-07,Online-Remote,6,4,66.67,100.0,76.67,In Progress,Good
+INT-2026-000171,Intern_171,Backend Development with Supabase,2026-10-29,4 Weeks,4,2026-11-26,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000172,Intern_172,Python & Automation,2026-10-26,3 Weeks,3,2026-11-16,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000173,Intern_173,GitHub & Open Source Development,2026-11-15,4 Weeks,4,2026-12-13,Online-Remote,8,5,62.5,100.0,73.75,In Progress,Good
+INT-2026-000174,Intern_174,AI Workflow Automation,2026-10-29,4 Weeks,4,2026-11-26,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000175,Intern_175,Data Analytics & Visualization,2026-11-06,4 Weeks,4,2026-12-04,Online-Remote,8,4,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000176,Intern_176,Cloud & DevOps Engineering,2026-10-22,4 Weeks,4,2026-11-19,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000177,Intern_177,Software Testing & QA Automation,2026-10-01,4 Weeks,4,2026-10-29,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000178,Intern_178,AI Chatbot & RAG Development,2026-11-04,6 Weeks,6,2026-12-16,Online-Remote,12,6,50.0,50.0,50.0,In Progress,Average
+INT-2026-000179,Intern_179,Cyber Security,2026-10-15,3 Weeks,3,2026-11-05,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000180,Intern_180,Flutter Development,2026-10-15,4 Weeks,4,2026-11-12,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000181,Intern_181,UI/UX Design,2026-10-05,4 Weeks,4,2026-11-02,Online-Remote,8,7,87.5,71.43,82.68,Ended - Incomplete,Good
+INT-2026-000182,Intern_182,Prompt Engineering,2026-10-15,4 Weeks,4,2026-11-12,Online-Remote,8,2,25.0,100.0,47.5,Ended - Incomplete,Needs Improvement
+INT-2026-000183,Intern_183,Front End Development,2026-10-26,4 Weeks,4,2026-11-23,Online-Remote,8,6,75.0,66.67,72.5,Ended - Incomplete,Good
+INT-2026-000184,Intern_184,Web Development,2026-10-27,4 Weeks,4,2026-11-24,Online-Remote,8,5,62.5,60.0,61.75,Ended - Incomplete,Average
+INT-2026-000185,Intern_185,Artificial Intelligence & Machine Learning,2026-10-11,3 Weeks,3,2026-11-01,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000186,Intern_186,Backend Development with Supabase,2026-10-10,3 Weeks,3,2026-10-31,Online-Remote,6,6,100.0,66.67,90.0,Completed,Excellent
+INT-2026-000187,Intern_187,Python & Automation,2026-11-13,4 Weeks,4,2026-12-11,Online-Remote,8,5,62.5,100.0,73.75,In Progress,Good
+INT-2026-000188,Intern_188,GitHub & Open Source Development,2026-11-01,4 Weeks,4,2026-11-29,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000189,Intern_189,AI Workflow Automation,2026-10-04,6 Weeks,6,2026-11-15,Online-Remote,12,10,83.33,90.0,85.33,Ended - Incomplete,Excellent
+INT-2026-000190,Intern_190,Data Analytics & Visualization,2026-11-14,6 Weeks,6,2026-12-26,Online-Remote,12,6,50.0,83.33,60.0,In Progress,Average
+INT-2026-000191,Intern_191,Cloud & DevOps Engineering,2026-10-18,4 Weeks,4,2026-11-15,Online-Remote,8,7,87.5,57.14,78.39,Ended - Incomplete,Good
+INT-2026-000192,Intern_192,Software Testing & QA Automation,2026-10-11,6 Weeks,6,2026-11-22,Online-Remote,12,7,58.33,71.43,62.26,Ended - Incomplete,Average
+INT-2026-000193,Intern_193,AI Chatbot & RAG Development,2026-10-24,4 Weeks,4,2026-11-21,Online-Remote,8,2,25.0,100.0,47.5,Ended - Incomplete,Needs Improvement
+INT-2026-000194,Intern_194,Cyber Security,2026-11-12,3 Weeks,3,2026-12-03,Online-Remote,6,2,33.33,100.0,53.33,Ended - Incomplete,Average
+INT-2026-000195,Intern_195,Flutter Development,2026-11-17,3 Weeks,3,2026-12-08,Online-Remote,6,4,66.67,75.0,69.17,In Progress,Average
+INT-2026-000196,Intern_196,UI/UX Design,2026-10-26,4 Weeks,4,2026-11-23,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000197,Intern_197,Prompt Engineering,2026-10-02,4 Weeks,4,2026-10-30,Online-Remote,8,5,62.5,100.0,73.75,Ended - Incomplete,Good
+INT-2026-000198,Intern_198,Front End Development,2026-10-27,3 Weeks,3,2026-11-17,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000199,Intern_199,Web Development,2026-10-09,3 Weeks,3,2026-10-30,Online-Remote,6,6,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000200,Intern_200,Artificial Intelligence & Machine Learning,2026-10-25,3 Weeks,3,2026-11-15,Online-Remote,6,5,83.33,60.0,76.33,Ended - Incomplete,Good
+INT-2026-000201,Intern_201,Backend Development with Supabase,2026-11-17,6 Weeks,6,2026-12-29,Online-Remote,12,5,41.67,100.0,59.17,In Progress,Average
+INT-2026-000202,Intern_202,Python & Automation,2026-10-26,6 Weeks,6,2026-12-07,Online-Remote,12,11,91.67,63.64,83.26,In Progress,Good
+INT-2026-000203,Intern_203,GitHub & Open Source Development,2026-11-01,3 Weeks,3,2026-11-22,Online-Remote,6,6,100.0,83.33,95.0,Completed,Excellent
+INT-2026-000204,Intern_204,AI Workflow Automation,2026-11-14,6 Weeks,6,2026-12-26,Online-Remote,12,6,50.0,66.67,55.0,In Progress,Average
+INT-2026-000205,Intern_205,Data Analytics & Visualization,2026-10-04,4 Weeks,4,2026-11-01,Online-Remote,8,6,75.0,33.33,62.5,Ended - Incomplete,Average
+INT-2026-000206,Intern_206,Cloud & DevOps Engineering,2026-10-23,4 Weeks,4,2026-11-20,Online-Remote,8,4,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000207,Intern_207,Software Testing & QA Automation,2026-10-17,6 Weeks,6,2026-11-28,Online-Remote,12,8,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000208,Intern_208,AI Chatbot & RAG Development,2026-10-17,6 Weeks,6,2026-11-28,Online-Remote,12,10,83.33,90.0,85.33,Ended - Incomplete,Excellent
+INT-2026-000209,Intern_209,Cyber Security,2026-11-03,4 Weeks,4,2026-12-01,Online-Remote,8,4,50.0,75.0,57.5,Ended - Incomplete,Average
+INT-2026-000210,Intern_210,Flutter Development,2026-10-22,4 Weeks,4,2026-11-19,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000211,Intern_211,UI/UX Design,2026-11-12,6 Weeks,6,2026-12-24,Online-Remote,12,3,25.0,66.67,37.5,In Progress,Needs Improvement
+INT-2026-000212,Intern_212,Prompt Engineering,2026-11-12,6 Weeks,6,2026-12-24,Online-Remote,12,7,58.33,100.0,70.83,In Progress,Good
+INT-2026-000213,Intern_213,Front End Development,2026-11-03,4 Weeks,4,2026-12-01,Online-Remote,8,4,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000214,Intern_214,Web Development,2026-10-15,4 Weeks,4,2026-11-12,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000215,Intern_215,Artificial Intelligence & Machine Learning,2026-10-05,3 Weeks,3,2026-10-26,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000216,Intern_216,Backend Development with Supabase,2026-11-14,4 Weeks,4,2026-12-12,Online-Remote,8,6,75.0,100.0,82.5,In Progress,Good
+INT-2026-000217,Intern_217,Python & Automation,2026-10-27,4 Weeks,4,2026-11-24,Online-Remote,8,6,75.0,50.0,67.5,Ended - Incomplete,Average
+INT-2026-000218,Intern_218,GitHub & Open Source Development,2026-11-04,4 Weeks,4,2026-12-02,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000219,Intern_219,AI Workflow Automation,2026-10-28,4 Weeks,4,2026-11-25,Online-Remote,8,8,100.0,62.5,88.75,Completed,Excellent
+INT-2026-000220,Intern_220,Data Analytics & Visualization,2026-11-07,4 Weeks,4,2026-12-05,Online-Remote,8,3,37.5,33.33,36.25,Ended - Incomplete,Needs Improvement
+INT-2026-000221,Intern_221,Cloud & DevOps Engineering,2026-11-14,4 Weeks,4,2026-12-12,Online-Remote,8,3,37.5,100.0,56.25,In Progress,Average
+INT-2026-000222,Intern_222,Software Testing & QA Automation,2026-11-15,6 Weeks,6,2026-12-27,Online-Remote,12,7,58.33,85.71,66.54,In Progress,Average
+INT-2026-000223,Intern_223,AI Chatbot & RAG Development,2026-10-04,4 Weeks,4,2026-11-01,Online-Remote,8,8,100.0,62.5,88.75,Completed,Excellent
+INT-2026-000224,Intern_224,Cyber Security,2026-11-10,4 Weeks,4,2026-12-08,Online-Remote,8,6,75.0,83.33,77.5,In Progress,Good
+INT-2026-000225,Intern_225,Flutter Development,2026-10-30,6 Weeks,6,2026-12-11,Online-Remote,12,8,66.67,87.5,72.92,In Progress,Good
+INT-2026-000226,Intern_226,UI/UX Design,2026-10-21,4 Weeks,4,2026-11-18,Online-Remote,8,3,37.5,66.67,46.25,Ended - Incomplete,Needs Improvement
+INT-2026-000227,Intern_227,Prompt Engineering,2026-10-29,3 Weeks,3,2026-11-19,Online-Remote,6,3,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000228,Intern_228,Front End Development,2026-10-21,4 Weeks,4,2026-11-18,Online-Remote,8,2,25.0,100.0,47.5,Ended - Incomplete,Needs Improvement
+INT-2026-000229,Intern_229,Web Development,2026-10-10,4 Weeks,4,2026-11-07,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000230,Intern_230,Artificial Intelligence & Machine Learning,2026-11-20,4 Weeks,4,2026-12-18,Online-Remote,8,3,37.5,66.67,46.25,In Progress,Needs Improvement
+INT-2026-000231,Intern_231,Backend Development with Supabase,2026-11-14,3 Weeks,3,2026-12-05,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000232,Intern_232,Python & Automation,2026-11-15,3 Weeks,3,2026-12-06,Online-Remote,6,5,83.33,60.0,76.33,Ended - Incomplete,Good
+INT-2026-000233,Intern_233,GitHub & Open Source Development,2026-11-04,3 Weeks,3,2026-11-25,Online-Remote,6,3,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000234,Intern_234,AI Workflow Automation,2026-10-01,6 Weeks,6,2026-11-12,Online-Remote,12,11,91.67,100.0,94.17,Ended - Incomplete,Excellent
+INT-2026-000235,Intern_235,Data Analytics & Visualization,2026-11-19,3 Weeks,3,2026-12-10,Online-Remote,6,5,83.33,80.0,82.33,In Progress,Good
+INT-2026-000236,Intern_236,Cloud & DevOps Engineering,2026-11-14,3 Weeks,3,2026-12-05,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000237,Intern_237,Software Testing & QA Automation,2026-11-14,4 Weeks,4,2026-12-12,Online-Remote,8,6,75.0,100.0,82.5,In Progress,Good
+INT-2026-000238,Intern_238,AI Chatbot & RAG Development,2026-10-20,4 Weeks,4,2026-11-17,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000239,Intern_239,Cyber Security,2026-11-08,4 Weeks,4,2026-12-06,Online-Remote,8,3,37.5,100.0,56.25,Ended - Incomplete,Average
+INT-2026-000240,Intern_240,Flutter Development,2026-10-18,4 Weeks,4,2026-11-15,Online-Remote,8,4,50.0,75.0,57.5,Ended - Incomplete,Average
+INT-2026-000241,Intern_241,UI/UX Design,2026-11-18,3 Weeks,3,2026-12-09,Online-Remote,6,3,50.0,66.67,55.0,In Progress,Average
+INT-2026-000242,Intern_242,Prompt Engineering,2026-10-06,3 Weeks,3,2026-10-27,Online-Remote,6,5,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000243,Intern_243,Front End Development,2026-11-01,6 Weeks,6,2026-12-13,Online-Remote,12,7,58.33,71.43,62.26,In Progress,Average
+INT-2026-000244,Intern_244,Web Development,2026-10-31,4 Weeks,4,2026-11-28,Online-Remote,8,6,75.0,66.67,72.5,Ended - Incomplete,Good
+INT-2026-000245,Intern_245,Artificial Intelligence & Machine Learning,2026-11-03,3 Weeks,3,2026-11-24,Online-Remote,6,6,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000246,Intern_246,Backend Development with Supabase,2026-11-06,6 Weeks,6,2026-12-18,Online-Remote,12,7,58.33,85.71,66.54,In Progress,Average
+INT-2026-000247,Intern_247,Python & Automation,2026-11-15,6 Weeks,6,2026-12-27,Online-Remote,12,7,58.33,100.0,70.83,In Progress,Good
+INT-2026-000248,Intern_248,GitHub & Open Source Development,2026-11-08,4 Weeks,4,2026-12-06,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000249,Intern_249,AI Workflow Automation,2026-11-11,4 Weeks,4,2026-12-09,Online-Remote,8,4,50.0,75.0,57.5,In Progress,Average
+INT-2026-000250,Intern_250,Data Analytics & Visualization,2026-10-29,6 Weeks,6,2026-12-10,Online-Remote,12,9,75.0,88.89,79.17,In Progress,Good
+INT-2026-000251,Intern_251,Cloud & DevOps Engineering,2026-11-13,6 Weeks,6,2026-12-25,Online-Remote,12,6,50.0,83.33,60.0,In Progress,Average
+INT-2026-000252,Intern_252,Software Testing & QA Automation,2026-11-02,3 Weeks,3,2026-11-23,Online-Remote,6,4,66.67,50.0,61.67,Ended - Incomplete,Average
+INT-2026-000253,Intern_253,AI Chatbot & RAG Development,2026-10-29,4 Weeks,4,2026-11-26,Online-Remote,8,3,37.5,100.0,56.25,Ended - Incomplete,Average
+INT-2026-000254,Intern_254,Cyber Security,2026-10-26,4 Weeks,4,2026-11-23,Online-Remote,8,6,75.0,100.0,82.5,Ended - Incomplete,Good
+INT-2026-000255,Intern_255,Flutter Development,2026-10-26,3 Weeks,3,2026-11-16,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000256,Intern_256,UI/UX Design,2026-11-09,6 Weeks,6,2026-12-21,Online-Remote,12,8,66.67,100.0,76.67,In Progress,Good
+INT-2026-000257,Intern_257,Prompt Engineering,2026-10-26,3 Weeks,3,2026-11-16,Online-Remote,6,4,66.67,50.0,61.67,Ended - Incomplete,Average
+INT-2026-000258,Intern_258,Front End Development,2026-11-05,4 Weeks,4,2026-12-03,Online-Remote,8,8,100.0,100.0,100.0,Completed,Excellent
+INT-2026-000259,Intern_259,Web Development,2026-10-02,4 Weeks,4,2026-10-30,Online-Remote,8,7,87.5,71.43,82.68,Ended - Incomplete,Good
+INT-2026-000260,Intern_260,Artificial Intelligence & Machine Learning,2026-11-03,4 Weeks,4,2026-12-01,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000261,Intern_261,Backend Development with Supabase,2026-10-21,3 Weeks,3,2026-11-11,Online-Remote,6,5,83.33,60.0,76.33,Ended - Incomplete,Good
+INT-2026-000262,Intern_262,Python & Automation,2026-10-12,4 Weeks,4,2026-11-09,Online-Remote,8,2,25.0,100.0,47.5,Ended - Incomplete,Needs Improvement
+INT-2026-000263,Intern_263,GitHub & Open Source Development,2026-10-12,3 Weeks,3,2026-11-02,Online-Remote,6,3,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000264,Intern_264,AI Workflow Automation,2026-11-13,6 Weeks,6,2026-12-25,Online-Remote,12,3,25.0,66.67,37.5,In Progress,Needs Improvement
+INT-2026-000265,Intern_265,Data Analytics & Visualization,2026-11-20,3 Weeks,3,2026-12-11,Online-Remote,6,1,16.67,100.0,41.67,In Progress,Needs Improvement
+INT-2026-000266,Intern_266,Cloud & DevOps Engineering,2026-11-01,6 Weeks,6,2026-12-13,Online-Remote,12,10,83.33,90.0,85.33,In Progress,Excellent
+INT-2026-000267,Intern_267,Software Testing & QA Automation,2026-11-05,6 Weeks,6,2026-12-17,Online-Remote,12,9,75.0,66.67,72.5,In Progress,Good
+INT-2026-000268,Intern_268,AI Chatbot & RAG Development,2026-11-06,4 Weeks,4,2026-12-04,Online-Remote,8,6,75.0,83.33,77.5,Ended - Incomplete,Good
+INT-2026-000269,Intern_269,Cyber Security,2026-10-04,4 Weeks,4,2026-11-01,Online-Remote,8,4,50.0,75.0,57.5,Ended - Incomplete,Average
+INT-2026-000270,Intern_270,Flutter Development,2026-11-17,6 Weeks,6,2026-12-29,Online-Remote,12,5,41.67,60.0,47.17,In Progress,Needs Improvement
+INT-2026-000271,Intern_271,UI/UX Design,2026-10-10,6 Weeks,6,2026-11-21,Online-Remote,12,3,25.0,66.67,37.5,Ended - Incomplete,Needs Improvement
+INT-2026-000272,Intern_272,Prompt Engineering,2026-10-14,3 Weeks,3,2026-11-04,Online-Remote,6,6,100.0,66.67,90.0,Completed,Excellent
+INT-2026-000273,Intern_273,Front End Development,2026-10-09,3 Weeks,3,2026-10-30,Online-Remote,6,5,83.33,60.0,76.33,Ended - Incomplete,Good
+INT-2026-000274,Intern_274,Web Development,2026-11-05,4 Weeks,4,2026-12-03,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000275,Intern_275,Artificial Intelligence & Machine Learning,2026-10-07,4 Weeks,4,2026-11-04,Online-Remote,8,5,62.5,80.0,67.75,Ended - Incomplete,Average
+INT-2026-000276,Intern_276,Backend Development with Supabase,2026-10-17,3 Weeks,3,2026-11-07,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent
+INT-2026-000277,Intern_277,Python & Automation,2026-10-27,6 Weeks,6,2026-12-08,Online-Remote,12,7,58.33,100.0,70.83,In Progress,Good
+INT-2026-000278,Intern_278,GitHub & Open Source Development,2026-10-13,4 Weeks,4,2026-11-10,Online-Remote,8,3,37.5,100.0,56.25,Ended - Incomplete,Average
+INT-2026-000279,Intern_279,AI Workflow Automation,2026-10-07,6 Weeks,6,2026-11-18,Online-Remote,12,11,91.67,100.0,94.17,Ended - Incomplete,Excellent
+INT-2026-000280,Intern_280,Data Analytics & Visualization,2026-10-28,3 Weeks,3,2026-11-18,Online-Remote,6,5,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000281,Intern_281,Cloud & DevOps Engineering,2026-10-20,6 Weeks,6,2026-12-01,Online-Remote,12,8,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000282,Intern_282,Software Testing & QA Automation,2026-11-19,3 Weeks,3,2026-12-10,Online-Remote,6,4,66.67,50.0,61.67,In Progress,Average
+INT-2026-000283,Intern_283,AI Chatbot & RAG Development,2026-10-17,3 Weeks,3,2026-11-07,Online-Remote,6,4,66.67,75.0,69.17,Ended - Incomplete,Average
+INT-2026-000284,Intern_284,Cyber Security,2026-10-25,3 Weeks,3,2026-11-15,Online-Remote,6,3,50.0,100.0,65.0,Ended - Incomplete,Average
+INT-2026-000285,Intern_285,Flutter Development,2026-11-12,4 Weeks,4,2026-12-10,Online-Remote,8,5,62.5,80.0,67.75,In Progress,Average
+INT-2026-000286,Intern_286,UI/UX Design,2026-10-07,3 Weeks,3,2026-10-28,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000287,Intern_287,Prompt Engineering,2026-10-20,6 Weeks,6,2026-12-01,Online-Remote,12,7,58.33,71.43,62.26,Ended - Incomplete,Average
+INT-2026-000288,Intern_288,Front End Development,2026-11-08,4 Weeks,4,2026-12-06,Online-Remote,8,8,100.0,75.0,92.5,Completed,Excellent
+INT-2026-000289,Intern_289,Web Development,2026-10-11,3 Weeks,3,2026-11-01,Online-Remote,6,2,33.33,50.0,38.33,Ended - Incomplete,Needs Improvement
+INT-2026-000290,Intern_290,Artificial Intelligence & Machine Learning,2026-11-12,6 Weeks,6,2026-12-24,Online-Remote,12,5,41.67,100.0,59.17,In Progress,Average
+INT-2026-000291,Intern_291,Backend Development with Supabase,2026-10-26,4 Weeks,4,2026-11-23,Online-Remote,8,7,87.5,85.71,86.96,Ended - Incomplete,Excellent
+INT-2026-000292,Intern_292,Python & Automation,2026-10-21,3 Weeks,3,2026-11-11,Online-Remote,6,2,33.33,100.0,53.33,Ended - Incomplete,Average
+INT-2026-000293,Intern_293,GitHub & Open Source Development,2026-10-16,4 Weeks,4,2026-11-13,Online-Remote,8,7,87.5,57.14,78.39,Ended - Incomplete,Good
+INT-2026-000294,Intern_294,AI Workflow Automation,2026-10-27,4 Weeks,4,2026-11-24,Online-Remote,8,7,87.5,71.43,82.68,Ended - Incomplete,Good
+INT-2026-000295,Intern_295,Data Analytics & Visualization,2026-10-30,3 Weeks,3,2026-11-20,Online-Remote,6,2,33.33,100.0,53.33,Ended - Incomplete,Average
+INT-2026-000296,Intern_296,Cloud & DevOps Engineering,2026-11-09,3 Weeks,3,2026-11-30,Online-Remote,6,5,83.33,80.0,82.33,Ended - Incomplete,Good
+INT-2026-000297,Intern_297,Software Testing & QA Automation,2026-11-08,6 Weeks,6,2026-12-20,Online-Remote,12,8,66.67,87.5,72.92,In Progress,Good
+INT-2026-000298,Intern_298,AI Chatbot & RAG Development,2026-10-04,4 Weeks,4,2026-11-01,Online-Remote,8,8,100.0,87.5,96.25,Completed,Excellent
+INT-2026-000299,Intern_299,Cyber Security,2026-10-19,3 Weeks,3,2026-11-09,Online-Remote,6,4,66.67,100.0,76.67,Ended - Incomplete,Good
+INT-2026-000300,Intern_300,Flutter Development,2026-10-29,3 Weeks,3,2026-11-19,Online-Remote,6,5,83.33,100.0,88.33,Ended - Incomplete,Excellent

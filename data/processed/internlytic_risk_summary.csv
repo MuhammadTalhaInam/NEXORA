@@ -1,0 +1,4 @@
+risk_level,total_interns,average_performance,average_progress,average_overdue_tasks,percentage
+High Risk,44,44.27,32.95,4.59,14.67
+Low Risk,102,87.05,88.97,0.57,34.0
+Medium Risk,154,68.01,61.88,2.44,51.33
